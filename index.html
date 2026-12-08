@@ -179,7 +179,7 @@
   <header class="masthead">
     <div class="eyebrow">Harmonica Cheatsheet</div>
     <h1 id="doc-title">Privacy Policy</h1>
-    <div class="updated" id="doc-updated">Last updated: 19 August 2026</div>
+    <div class="updated" id="doc-updated">Last updated: 8 December 2026</div>
     <nav class="lang-pick">
       <label for="lang">Language</label>
       <select id="lang"></select>
@@ -195,7 +195,8 @@
           and drawn on your device, and the app itself <strong>sends no data</strong>. There is
           no developer server, no user account, no advertising and no analytics. No personal data
           is collected, stored or transmitted. The microphone is used only while practice mode is
-          switched on, and nothing is recorded, stored or transmitted.
+          switched on or the app is listening in to find a song’s scale, and nothing is recorded, stored or transmitted.
+          An audio or video file you pick for scale suggestions is read on the device only; nothing is copied, stored or sent.
           An optional one-time purchase is handled entirely by Google Play; Google’s billing library
           brings the Android permissions Internet and network state for this.
           Questions: <a href="mailto:verynicedevelopments@gmail.com">verynicedevelopments@gmail.com</a>
@@ -229,7 +230,7 @@ var T = {};
 T.de = {
   name: "Deutsch", dir: "ltr",
   title: "Datenschutzerklärung",
-  updated: "Stand: 14. November 2026",
+  updated: "Stand: 8. Dezember 2026",
   langLabel: "Sprache",
   footer: "Harmonica Cheatsheet — Datenschutzerklärung",
   facts: [
@@ -242,16 +243,20 @@ T.de = {
     { h: "Kurz gesagt", p: [
       "Harmonica Cheatsheet ist ein Nachschlagewerk für Mundharmonikaspieler. Die App rechnet und zeichnet alles auf dem Gerät und <strong>sendet selbst keine Daten</strong>. Es gibt keinen Server des Anbieters, keine Nutzerkonten, keine Werbung und keine Analyse-Software. Es werden keine personenbezogenen Daten erhoben, gespeichert oder übertragen."
     ]},
-    { h: "Mikrofon im Übungsmodus", p: [
-      "Die App hat einen Übungsmodus: Sie hört über das Mikrofon mit und zeigt an, welcher Ton gerade gespielt wird und wie genau er sitzt. Dafür fragt sie einmalig die Berechtigung <em>Mikrofon</em> ab."
+    { h: "Mikrofon: Übungsmodus und Mithören", p: [
+      "Die App nutzt das Mikrofon für zwei Funktionen: Im <strong>Übungsmodus</strong> hört sie mit und zeigt an, welcher Ton gerade gespielt wird und wie genau er sitzt. Beim <strong>Mithören</strong> (Bildschirm „Tonleitern“, Knopf „Erkennen“) hört sie einem Lied zu, das in der Nähe läuft, etwa aus einem Lautsprecher, und schlägt passende Tonleitern vor. Dafür fragt sie einmalig die Berechtigung <em>Mikrofon</em> ab."
     ], ul: [
-      "Das Mikrofon läuft <strong>nur, solange der Übungsmodus eingeschaltet ist</strong>. Wird er ausgeschaltet oder die App verlassen, gibt sie das Mikrofon sofort wieder frei.",
+      "Das Mikrofon läuft <strong>nur, solange der Übungsmodus eingeschaltet ist oder das Mithören läuft</strong>. Wird der Übungsmodus ausgeschaltet oder das Mithören beendet oder geschlossen, gibt die App das Mikrofon sofort wieder frei. Das Mithören endet außerdem von selbst nach höchstens fünf Minuten.",
       "Es wird <strong>nichts aufgezeichnet und nichts gespeichert</strong>. Das Signal wird im Arbeitsspeicher in kurzen Abschnitten auf seine Tonhöhe untersucht und anschließend verworfen.",
       "Es wird <strong>nichts übertragen</strong>. Die Auswertung geschieht vollständig auf dem Gerät; das Tonsignal verlässt es nie.",
-      "Der Übungsmodus ist ausgeschaltet, solange man ihn nicht selbst einschaltet. Ohne ihn fordert die App das Mikrofon gar nicht erst an."
+      "Beide Funktionen sind aus, solange man sie nicht selbst startet. Ohne sie fordert die App das Mikrofon gar nicht erst an."
+    ]},
+    { h: "Tonleitern aus einer Datei vorschlagen", p: [
+      "Auf dem Bildschirm „Tonleitern“ (Knopf „Erkennen“) kann die App auch Tonleitern aus einer Audio- oder Videodatei vorschlagen. Die Datei wählst du selbst in der Dateiauswahl von Android aus; die App erhält dadurch nur Zugriff auf diese eine Datei und braucht keine weitere Berechtigung. Die Tonspur wird <strong>nur auf dem Gerät</strong> im Arbeitsspeicher ausgewertet. <strong>Nichts wird kopiert, gespeichert oder gesendet.</strong>",
+      "Tippst du auf eine vorgeschlagene Tonleiter, wird sie wie jede andere Auswahl eingestellt (und gegebenenfalls mit den Einstellungen gespeichert, siehe unten). Dateiname und Analyse merkt sich die App nicht."
     ]},
     { h: "Welche Daten auf dem Gerät liegen", p: [
-      "Die App speichert deine Anzeige- und Darstellungseinstellungen lokal auf deinem Gerät (über die Android-eigene <em>DataStore</em>-Funktion) — zum Beispiel die gewählte Anzeigesprache, das Farbschema, die Darstellung der Lochnummern-Reihe, deine eigenen Farben und Zeichen für die Tonstufen und ob ein einmaliger Hinweis schon gesehen wurde.",
+      "Die App speichert deine Anzeige- und Darstellungseinstellungen lokal auf deinem Gerät (über die Android-eigene <em>DataStore</em>-Funktion) — zum Beispiel die gewählte Anzeigesprache, das Farbschema, die Darstellung der Lochnummern-Reihe, deine eigenen Farben und Zeichen für die Tonstufen, deine selbst angelegten Tonleitern, die zuletzt gezeigte Ansicht (auch eine Tonleiter, die du aus dem Mithören oder einer Datei übernimmst) und ob ein einmaliger Hinweis schon gesehen wurde.",
       "Das sind keine personenbezogenen Daten, und sie verlassen dein Gerät nicht. Wenn du die Android-Datensicherung aktiviert hast, sichert Android sie zusammen mit anderen App-Daten in dein Google-Konto; das ist eine Funktion des Betriebssystems, nicht der App."
     ]},
     { h: "Einmalkauf über Google Play", p: [
@@ -259,7 +264,7 @@ T.de = {
       "Zahlungsdaten werden ausschließlich von Google verarbeitet; der Anbieter dieser App bekommt weder Name noch Anschrift noch Zahlungsmittel zu sehen. Dafür gilt Googles eigene Datenschutzerklärung: <a href=\"https://policies.google.com/privacy\">policies.google.com/privacy</a>."
     ]},
     { h: "Berechtigungen im Überblick", ul: [
-      "<strong>Mikrofon</strong> — nur für den Übungsmodus, siehe oben.",
+      "<strong>Mikrofon</strong> — nur für den Übungsmodus und das Mithören, siehe oben.",
       "<strong>Google Play Billing</strong> — damit die App den Einmalkauf über die Play-Store-App abwickeln kann.",
       "<strong>Internet und Netzwerkstatus</strong> — bringt Googles Kaufbibliothek mit, genutzt nur für die Kaufabwicklung mit Google Play; die App selbst sendet darüber keine Daten."
     ], p: [
@@ -283,7 +288,7 @@ T.de = {
 T.en = {
   name: "English", dir: "ltr",
   title: "Privacy Policy",
-  updated: "Last updated: 14 November 2026",
+  updated: "Last updated: 8 December 2026",
   langLabel: "Language",
   footer: "Harmonica Cheatsheet — Privacy Policy",
   facts: [
@@ -296,16 +301,20 @@ T.en = {
     { h: "In short", p: [
       "Harmonica Cheatsheet is a reference app for harmonica players. Everything is computed and drawn on your device, and the app itself <strong>sends no data</strong>. There is no developer server, no user account, no advertising and no analytics software. No personal data is collected, stored or transmitted."
     ]},
-    { h: "Microphone in practice mode", p: [
-      "The app has a practice mode: it listens through the microphone and shows which note you are playing and how accurately you hit it. For this it asks once for the <em>microphone</em> permission."
+    { h: "Microphone: practice mode and listening in", p: [
+      "The app uses the microphone for two features: in <strong>practice mode</strong> it listens and shows which note you are playing and how accurately you hit it. When you let it <strong>listen in</strong> (Scales screen, Detect button), it listens to a song playing nearby, for example from a speaker, and suggests matching scales. For this it asks once for the <em>microphone</em> permission."
     ], ul: [
-      "The microphone runs <strong>only while practice mode is switched on</strong>. Turn it off or leave the app and the microphone is released immediately.",
+      "The microphone runs <strong>only while practice mode is switched on or the app is listening in</strong>. Turn practice mode off, or stop or close the listening view, and the microphone is released immediately. Listening in also stops by itself after five minutes at most.",
       "<strong>Nothing is recorded and nothing is stored.</strong> The signal is examined for its pitch in short chunks held in memory, and then discarded.",
       "<strong>Nothing is transmitted.</strong> The analysis happens entirely on the device; the audio never leaves it.",
-      "Practice mode stays off until you switch it on yourself. Without it the app never even requests the microphone."
+      "Both features stay off until you start them yourself. Without them the app never even requests the microphone."
+    ]},
+    { h: "Suggesting scales from a file", p: [
+      "On the Scales screen (Detect button) the app can also suggest scales from an audio or video file. You pick the file yourself in Android’s file picker; this gives the app access to that one file only, and no further permission is needed. The audio track is analysed in memory <strong>on the device only</strong>. <strong>Nothing is copied, stored or sent.</strong>",
+      "If you tap a suggested scale, it is selected like any other choice (and may be kept with your settings, see below). The app does not keep the file name or the analysis."
     ]},
     { h: "What is stored on the device", p: [
-      "The app stores your display and appearance preferences locally on your device, using the built-in Android <em>DataStore</em> mechanism — for example the selected display language, the colour scheme, how the hole-number row is shown, your own colours and markers for the scale degrees, and whether a one-off hint has already been seen.",
+      "The app stores your display and appearance preferences locally on your device, using the built-in Android <em>DataStore</em> mechanism — for example the selected display language, the colour scheme, how the hole-number row is shown, your own colours and markers for the scale degrees, scales you have created yourself, the last view shown (including a scale you adopt from listening in or from a file), and whether a one-off hint has already been seen.",
       "None of this is personal data, and it does not leave your device. If you have Android backup enabled, Android saves it to your Google account along with other app data; that is a function of the operating system, not of this app."
     ]},
     { h: "One-time purchase on Google Play", p: [
@@ -313,7 +322,7 @@ T.en = {
       "Payment data is processed exclusively by Google; the developer of this app never sees your name, address or payment method. The Google privacy policy applies to that: <a href=\"https://policies.google.com/privacy\">policies.google.com/privacy</a>."
     ]},
     { h: "Permissions at a glance", ul: [
-      "<strong>Microphone</strong> — for practice mode only, see above.",
+      "<strong>Microphone</strong> — only for practice mode and listening in, see above.",
       "<strong>Google Play Billing</strong> — so that the app can handle the one-time purchase through the Play Store app.",
       "<strong>Internet and network state</strong> — come with Google’s billing library and are used only for processing purchases with Google Play; the app itself sends no data through them."
     ], p: [
@@ -337,7 +346,7 @@ T.en = {
 T.fr = {
   name: "Français", dir: "ltr",
   title: "Politique de confidentialité",
-  updated: "Dernière mise à jour : 14 novembre 2026",
+  updated: "Dernière mise à jour : 8 décembre 2026",
   langLabel: "Langue",
   footer: "Harmonica Cheatsheet — Politique de confidentialité",
   binding: "Cette traduction est fournie pour faciliter la compréhension. Seule la version allemande fait foi.",
@@ -351,16 +360,20 @@ T.fr = {
     { h: "En bref", p: [
       "Harmonica Cheatsheet est un ouvrage de référence pour les harmonicistes. Tout est calculé et dessiné sur votre appareil, et l'application elle-même <strong>n'envoie aucune donnée</strong>. Il n'existe aucun serveur de l'éditeur, aucun compte utilisateur, aucune publicité et aucun logiciel d'analyse. Aucune donnée à caractère personnel n'est collectée, conservée ni transmise."
     ]},
-    { h: "Le microphone en mode entraînement", p: [
-      "L'application propose un mode entraînement : elle écoute par le microphone et indique quelle note vous jouez et avec quelle justesse. Pour cela, elle demande une seule fois l'autorisation <em>Microphone</em>."
+    { h: "Le microphone : mode entraînement et écoute", p: [
+      "L'application utilise le microphone pour deux fonctions : en <strong>mode entraînement</strong>, elle écoute et indique quelle note vous jouez et avec quelle justesse. Avec <strong>Écouter</strong> (écran « Gammes », bouton « Détecter »), elle écoute un morceau qui passe à proximité, par exemple sur une enceinte, et propose des gammes adaptées. Pour cela, elle demande une seule fois l'autorisation <em>Microphone</em>."
     ], ul: [
-      "Le microphone ne fonctionne <strong>que tant que le mode entraînement est activé</strong>. Dès que vous le désactivez ou quittez l'application, le microphone est immédiatement libéré.",
+      "Le microphone ne fonctionne <strong>que tant que le mode entraînement est activé ou que l'écoute est en cours</strong>. Dès que vous désactivez le mode entraînement, ou que vous arrêtez ou fermez l'écoute, le microphone est immédiatement libéré. L'écoute s'arrête en outre d'elle-même au bout de cinq minutes au plus.",
       "<strong>Rien n'est enregistré ni conservé.</strong> Le signal est analysé en mémoire, par courts fragments, pour en déterminer la hauteur, puis il est supprimé.",
       "<strong>Rien n'est transmis.</strong> L'analyse a lieu entièrement sur l'appareil ; le signal audio ne le quitte jamais.",
-      "Le mode entraînement reste désactivé tant que vous ne l'activez pas vous-même. Sans lui, l'application ne demande même pas le microphone."
+      "Les deux fonctions restent désactivées tant que vous ne les lancez pas vous-même. Sans elles, l'application ne demande même pas le microphone."
+    ]},
+    { h: "Proposer des gammes à partir d'un fichier", p: [
+      "Sur l'écran « Gammes » (bouton « Détecter »), l'application peut aussi proposer des gammes à partir d'un fichier audio ou vidéo. Vous choisissez vous-même le fichier dans le sélecteur de fichiers d'Android ; l'application n'obtient ainsi l'accès qu'à ce seul fichier et n'a besoin d'aucune autre autorisation. La piste audio est analysée en mémoire, <strong>uniquement sur l'appareil</strong>. <strong>Rien n'est copié, conservé ni envoyé.</strong>",
+      "Si vous touchez une gamme proposée, elle est sélectionnée comme n'importe quel autre choix (et, le cas échéant, enregistrée avec les réglages, voir ci-dessous). L'application ne garde ni le nom du fichier ni l'analyse."
     ]},
     { h: "Ce qui est conservé sur l'appareil", p: [
-      "L'application enregistre localement sur votre appareil vos préférences d'affichage et de présentation, au moyen du mécanisme <em>DataStore</em> intégré à Android — par exemple la langue d'affichage choisie, le thème de couleurs, la présentation de la rangée des numéros de trous, vos propres couleurs et symboles pour les degrés, et si une indication ponctuelle a déjà été vue.",
+      "L'application enregistre localement sur votre appareil vos préférences d'affichage et de présentation, au moyen du mécanisme <em>DataStore</em> intégré à Android — par exemple la langue d'affichage choisie, le thème de couleurs, la présentation de la rangée des numéros de trous, vos propres couleurs et symboles pour les degrés, les gammes que vous avez créées vous-même, la dernière vue affichée (y compris une gamme reprise de l'écoute ou d'un fichier) et si une indication ponctuelle a déjà été vue.",
       "Il ne s'agit pas de données à caractère personnel et elles ne quittent pas votre appareil. Si vous avez activé la sauvegarde Android, le système les enregistre dans votre compte Google avec les autres données d'applications ; il s'agit d'une fonction du système d'exploitation, pas de cette application."
     ]},
     { h: "Achat unique sur Google Play", p: [
@@ -368,7 +381,7 @@ T.fr = {
       "Les données de paiement sont traitées exclusivement par Google ; l'éditeur de cette application ne voit ni votre nom, ni votre adresse, ni votre moyen de paiement. La politique de confidentialité de Google s'applique à ce traitement : <a href=\"https://policies.google.com/privacy\">policies.google.com/privacy</a>."
     ]},
     { h: "Autorisations en un coup d'œil", ul: [
-      "<strong>Microphone</strong> — uniquement pour le mode entraînement, voir ci-dessus.",
+      "<strong>Microphone</strong> — uniquement pour le mode entraînement et l'écoute, voir ci-dessus.",
       "<strong>Google Play Billing</strong> — pour que l'application puisse gérer l'achat unique via l'application Play Store.",
       "<strong>Internet et état du réseau</strong> — fournies par la bibliothèque d'achat de Google et utilisées uniquement pour traiter les achats avec Google Play ; l'application elle-même n'envoie aucune donnée par ce biais."
     ], p: [
@@ -392,7 +405,7 @@ T.fr = {
 T.es = {
   name: "Español", dir: "ltr",
   title: "Política de privacidad",
-  updated: "Última actualización: 14 de noviembre de 2026",
+  updated: "Última actualización: 8 de diciembre de 2026",
   langLabel: "Idioma",
   footer: "Harmonica Cheatsheet — Política de privacidad",
   binding: "Esta traducción se ofrece para facilitar la comprensión. Solo la versión alemana es vinculante.",
@@ -406,16 +419,20 @@ T.es = {
     { h: "En resumen", p: [
       "Harmonica Cheatsheet es una obra de consulta para armonicistas. Todo se calcula y se dibuja en tu dispositivo, y la aplicación por sí misma <strong>no envía ningún dato</strong>. No existe ningún servidor del desarrollador, ninguna cuenta de usuario, ninguna publicidad ni ningún software de análisis. No se recopilan, almacenan ni transmiten datos personales."
     ]},
-    { h: "El micrófono en el modo de práctica", p: [
-      "La aplicación tiene un modo de práctica: escucha a través del micrófono y muestra qué nota estás tocando y con cuánta precisión la afinas. Para ello solicita una sola vez el permiso de <em>micrófono</em>."
+    { h: "El micrófono: modo de práctica y escucha", p: [
+      "La aplicación usa el micrófono para dos funciones: en el <strong>modo de práctica</strong> escucha y muestra qué nota estás tocando y con cuánta precisión la afinas. Con <strong>Escuchar</strong> (pantalla «Escalas», botón «Detectar»), escucha una canción que suena cerca, por ejemplo en un altavoz, y te propone escalas adecuadas. Para ello solicita una sola vez el permiso de <em>micrófono</em>."
     ], ul: [
-      "El micrófono funciona <strong>solo mientras el modo de práctica está activado</strong>. Si lo desactivas o sales de la aplicación, el micrófono se libera de inmediato.",
+      "El micrófono funciona <strong>solo mientras el modo de práctica está activado o la escucha está en marcha</strong>. Si desactivas el modo de práctica, o detienes o cierras la escucha, el micrófono se libera de inmediato. Además, la escucha termina por sí sola al cabo de cinco minutos como máximo.",
       "<strong>No se graba ni se guarda nada.</strong> La señal se analiza en la memoria, en fragmentos cortos, para determinar su altura, y después se descarta.",
       "<strong>No se transmite nada.</strong> El análisis se realiza por completo en el dispositivo; la señal de audio nunca sale de él.",
-      "El modo de práctica permanece desactivado mientras no lo actives tú. Sin él, la aplicación ni siquiera solicita el micrófono."
+      "Ambas funciones permanecen desactivadas mientras no las inicies tú. Sin ellas, la aplicación ni siquiera solicita el micrófono."
+    ]},
+    { h: "Proponer escalas a partir de un archivo", p: [
+      "En la pantalla «Escalas» (botón «Detectar»), la aplicación también puede proponer escalas a partir de un archivo de audio o vídeo. Eliges tú mismo el archivo en el selector de archivos de Android; así la aplicación solo obtiene acceso a ese único archivo y no necesita ningún otro permiso. La pista de audio se analiza en la memoria, <strong>solo en el dispositivo</strong>. <strong>No se copia, no se guarda ni se envía nada.</strong>",
+      "Si tocas una escala propuesta, se selecciona como cualquier otra elección (y, en su caso, se guarda con los ajustes, véase más abajo). La aplicación no guarda ni el nombre del archivo ni el análisis."
     ]},
     { h: "Qué se guarda en el dispositivo", p: [
-      "La aplicación guarda localmente en tu dispositivo tus preferencias de visualización y presentación, mediante el mecanismo <em>DataStore</em> integrado en Android — por ejemplo el idioma de la interfaz elegido, el esquema de color, la presentación de la fila de números de agujero, tus propios colores y símbolos para los grados de la escala, y si ya se ha visto un aviso puntual.",
+      "La aplicación guarda localmente en tu dispositivo tus preferencias de visualización y presentación, mediante el mecanismo <em>DataStore</em> integrado en Android — por ejemplo el idioma de la interfaz elegido, el esquema de color, la presentación de la fila de números de agujero, tus propios colores y símbolos para los grados de la escala, las escalas que hayas creado tú mismo, la última vista mostrada (también una escala que adoptes de la escucha o de un archivo) y si ya se ha visto un aviso puntual.",
       "No son datos personales y no salen de tu dispositivo. Si tienes activada la copia de seguridad de Android, el sistema los guarda en tu cuenta de Google junto con los datos de otras aplicaciones; se trata de una función del sistema operativo, no de esta aplicación."
     ]},
     { h: "Compra única en Google Play", p: [
@@ -423,7 +440,7 @@ T.es = {
       "Los datos de pago los procesa exclusivamente Google; el desarrollador de esta aplicación no ve tu nombre, ni tu dirección, ni tu medio de pago. A ese tratamiento se aplica la política de privacidad de Google: <a href=\"https://policies.google.com/privacy\">policies.google.com/privacy</a>."
     ]},
     { h: "Permisos de un vistazo", ul: [
-      "<strong>Micrófono</strong> — solo para el modo de práctica, véase más arriba.",
+      "<strong>Micrófono</strong> — solo para el modo de práctica y la escucha, véase más arriba.",
       "<strong>Google Play Billing</strong> — para que la aplicación pueda gestionar la compra única a través de la aplicación Play Store.",
       "<strong>Internet y estado de la red</strong> — los trae la biblioteca de compras de Google y solo se usan para tramitar compras con Google Play; la aplicación por sí misma no envía datos a través de ellos."
     ], p: [
@@ -447,7 +464,7 @@ T.es = {
 T.it = {
   name: "Italiano", dir: "ltr",
   title: "Informativa sulla privacy",
-  updated: "Ultimo aggiornamento: 14 novembre 2026",
+  updated: "Ultimo aggiornamento: 8 dicembre 2026",
   langLabel: "Lingua",
   footer: "Harmonica Cheatsheet — Informativa sulla privacy",
   binding: "Questa traduzione è fornita per agevolare la comprensione. Fa fede esclusivamente la versione tedesca.",
@@ -461,16 +478,20 @@ T.it = {
     { h: "In breve", p: [
       "Harmonica Cheatsheet è un'opera di consultazione per armonicisti. Tutto viene calcolato e disegnato sul tuo dispositivo e l'app di per sé <strong>non invia alcun dato</strong>. Non esiste alcun server del fornitore, nessun account utente, nessuna pubblicità e nessun software di analisi. Non vengono raccolti, conservati né trasmessi dati personali."
     ]},
-    { h: "Il microfono nella modalità di esercizio", p: [
-      "L'app dispone di una modalità di esercizio: ascolta tramite il microfono e mostra quale nota stai suonando e con quanta precisione la intoni. A questo scopo chiede una sola volta l'autorizzazione <em>Microfono</em>."
+    { h: "Il microfono: modalità di esercizio e ascolto", p: [
+      "L'app usa il microfono per due funzioni: nella <strong>modalità di esercizio</strong> ascolta e mostra quale nota stai suonando e con quanta precisione la intoni. Con <strong>Ascolta</strong> (schermata «Scale», pulsante «Riconosci») ascolta un brano che sta suonando nelle vicinanze, per esempio da una cassa, e propone scale adatte. A questo scopo chiede una sola volta l'autorizzazione <em>Microfono</em>."
     ], ul: [
-      "Il microfono è attivo <strong>solo finché la modalità di esercizio è accesa</strong>. Se la spegni o esci dall'app, il microfono viene rilasciato immediatamente.",
+      "Il microfono è attivo <strong>solo finché la modalità di esercizio è accesa o l'ascolto è in corso</strong>. Se spegni la modalità di esercizio, oppure interrompi o chiudi l'ascolto, il microfono viene rilasciato immediatamente. Inoltre l'ascolto termina da solo dopo al massimo cinque minuti.",
       "<strong>Non viene registrato né salvato nulla.</strong> Il segnale viene analizzato in memoria, in brevi frammenti, per determinarne l'altezza, e poi scartato.",
       "<strong>Non viene trasmesso nulla.</strong> L'analisi avviene interamente sul dispositivo; il segnale audio non lo lascia mai.",
-      "La modalità di esercizio resta spenta finché non la accendi tu. Senza di essa l'app non richiede nemmeno il microfono."
+      "Entrambe le funzioni restano spente finché non le avvii tu. Senza di esse l'app non richiede nemmeno il microfono."
+    ]},
+    { h: "Proporre scale da un file", p: [
+      "Nella schermata «Scale» (pulsante «Riconosci») l'app può anche proporre scale a partire da un file audio o video. Il file lo scegli tu nel selettore di file di Android; in questo modo l'app ottiene accesso solo a quel file e non ha bisogno di altre autorizzazioni. La traccia audio viene analizzata in memoria <strong>solo sul dispositivo</strong>. <strong>Non viene copiato, salvato né inviato nulla.</strong>",
+      "Se tocchi una scala proposta, viene impostata come qualsiasi altra scelta (ed eventualmente salvata con le impostazioni, vedi sotto). L'app non memorizza né il nome del file né l'analisi."
     ]},
     { h: "Quali dati restano sul dispositivo", p: [
-      "L'app salva localmente sul tuo dispositivo le tue impostazioni di visualizzazione e di presentazione, tramite il meccanismo <em>DataStore</em> integrato in Android — per esempio la lingua dell'interfaccia scelta, lo schema di colori, la presentazione della riga dei numeri dei fori, i tuoi colori e simboli per i gradi della scala e se un avviso una tantum è già stato visto.",
+      "L'app salva localmente sul tuo dispositivo le tue impostazioni di visualizzazione e di presentazione, tramite il meccanismo <em>DataStore</em> integrato in Android — per esempio la lingua dell'interfaccia scelta, lo schema di colori, la presentazione della riga dei numeri dei fori, i tuoi colori e simboli per i gradi della scala, le scale che hai creato tu, l'ultima vista mostrata (anche una scala che riprendi dall'ascolto o da un file) e se un avviso una tantum è già stato visto.",
       "Non sono dati personali e non lasciano il tuo dispositivo. Se hai attivato il backup di Android, il sistema li salva nel tuo account Google insieme ai dati delle altre app; si tratta di una funzione del sistema operativo, non di questa app."
     ]},
     { h: "Acquisto unico su Google Play", p: [
@@ -478,7 +499,7 @@ T.it = {
       "I dati di pagamento sono trattati esclusivamente da Google; il fornitore di questa app non vede né il tuo nome, né il tuo indirizzo, né il tuo metodo di pagamento. A tale trattamento si applica l'informativa sulla privacy di Google: <a href=\"https://policies.google.com/privacy\">policies.google.com/privacy</a>."
     ]},
     { h: "Autorizzazioni in sintesi", ul: [
-      "<strong>Microfono</strong> — solo per la modalità di esercizio, vedi sopra.",
+      "<strong>Microfono</strong> — solo per la modalità di esercizio e l'ascolto, vedi sopra.",
       "<strong>Google Play Billing</strong> — perché l'app possa gestire l'acquisto unico tramite l'app Play Store.",
       "<strong>Internet e stato della rete</strong> — arrivano con la libreria di acquisto di Google e servono solo a gestire gli acquisti con Google Play; l'app di per sé non invia dati attraverso di esse."
     ], p: [
@@ -502,7 +523,7 @@ T.it = {
 T.sv = {
   name: "Svenska", dir: "ltr",
   title: "Integritetspolicy",
-  updated: "Senast uppdaterad: 14 november 2026",
+  updated: "Senast uppdaterad: 8 december 2026",
   langLabel: "Språk",
   footer: "Harmonica Cheatsheet — Integritetspolicy",
   binding: "Den här översättningen tillhandahålls för att underlätta förståelsen. Endast den tyska versionen är bindande.",
@@ -516,16 +537,20 @@ T.sv = {
     { h: "Kort sagt", p: [
       "Harmonica Cheatsheet är ett uppslagsverk för munspelare. Allt beräknas och ritas på din enhet, och appen själv <strong>skickar inga data</strong>. Det finns ingen server hos utvecklaren, inga användarkonton, ingen reklam och ingen analysprogramvara. Inga personuppgifter samlas in, lagras eller överförs."
     ]},
-    { h: "Mikrofonen i övningsläget", p: [
-      "Appen har ett övningsläge: den lyssnar via mikrofonen och visar vilken ton du spelar och hur exakt du träffar den. För detta ber den en enda gång om behörigheten <em>Mikrofon</em>."
+    { h: "Mikrofonen: övningsläget och lyssning", p: [
+      "Appen använder mikrofonen för två funktioner: i <strong>övningsläget</strong> lyssnar den och visar vilken ton du spelar och hur exakt du träffar den. Med <strong>Lyssna</strong> (skärmen ”Skalor”, knappen ”Känn igen”) lyssnar den på en låt som spelas i närheten, till exempel från en högtalare, och föreslår passande skalor. För detta ber den en enda gång om behörigheten <em>Mikrofon</em>."
     ], ul: [
-      "Mikrofonen är igång <strong>endast så länge övningsläget är påslaget</strong>. Stänger du av det eller lämnar appen frigörs mikrofonen omedelbart.",
+      "Mikrofonen är igång <strong>endast så länge övningsläget är påslaget eller lyssningen pågår</strong>. Stänger du av övningsläget, eller avslutar eller stänger lyssningen, frigörs mikrofonen omedelbart. Lyssningen avslutas dessutom av sig själv efter högst fem minuter.",
       "<strong>Ingenting spelas in och ingenting sparas.</strong> Signalen analyseras i korta avsnitt i arbetsminnet för att bestämma tonhöjden och kastas sedan.",
       "<strong>Ingenting överförs.</strong> Analysen sker helt och hållet på enheten; ljudsignalen lämnar den aldrig.",
-      "Övningsläget är avstängt tills du själv slår på det. Utan det ber appen inte ens om mikrofonen."
+      "Båda funktionerna är avstängda tills du själv startar dem. Utan dem ber appen inte ens om mikrofonen."
+    ]},
+    { h: "Skalförslag från en fil", p: [
+      "På skärmen ”Skalor” (knappen ”Känn igen”) kan appen också föreslå skalor utifrån en ljud- eller videofil. Du väljer själv filen i Androids filväljare; appen får därigenom bara åtkomst till just den filen och behöver ingen ytterligare behörighet. Ljudspåret analyseras i arbetsminnet <strong>endast på enheten</strong>. <strong>Ingenting kopieras, sparas eller skickas.</strong>",
+      "Trycker du på en föreslagen skala ställs den in som vilket annat val som helst (och sparas i förekommande fall med inställningarna, se nedan). Filnamnet och analysen sparar appen inte."
     ]},
     { h: "Vad som sparas på enheten", p: [
-      "Appen sparar dina visnings- och utseendeinställningar lokalt på din enhet med hjälp av den inbyggda Android-funktionen <em>DataStore</em> — till exempel valt gränssnittsspråk, färgschemat, hur raden med hålnummer visas, dina egna färger och tecken för skalstegen samt om ett engångstips redan har visats.",
+      "Appen sparar dina visnings- och utseendeinställningar lokalt på din enhet med hjälp av den inbyggda Android-funktionen <em>DataStore</em> — till exempel valt gränssnittsspråk, färgschemat, hur raden med hålnummer visas, dina egna färger och tecken för skalstegen, skalor som du själv har skapat, den senast visade vyn (även en skala som du tar över från lyssningen eller från en fil) samt om ett engångstips redan har visats.",
       "Det är inga personuppgifter och de lämnar inte din enhet. Om du har aktiverat Android-säkerhetskopiering sparar Android dem i ditt Google-konto tillsammans med andra appdata; det är en funktion i operativsystemet, inte i den här appen."
     ]},
     { h: "Engångsköp på Google Play", p: [
@@ -533,7 +558,7 @@ T.sv = {
       "Betalningsuppgifter behandlas uteslutande av Google; utvecklaren av den här appen ser varken ditt namn, din adress eller ditt betalningsmedel. För den behandlingen gäller Googles egen integritetspolicy: <a href=\"https://policies.google.com/privacy\">policies.google.com/privacy</a>."
     ]},
     { h: "Behörigheter i korthet", ul: [
-      "<strong>Mikrofon</strong> — endast för övningsläget, se ovan.",
+      "<strong>Mikrofon</strong> — endast för övningsläget och lyssningen, se ovan.",
       "<strong>Google Play Billing</strong> — så att appen kan hantera engångsköpet via Play Butik-appen.",
       "<strong>Internet och nätverksstatus</strong> — följer med Googles köpbibliotek och används bara för att hantera köp med Google Play; appen själv skickar inga data via dem."
     ], p: [
@@ -557,7 +582,7 @@ T.sv = {
 T.ru = {
   name: "Русский", dir: "ltr",
   title: "Политика конфиденциальности",
-  updated: "Обновлено: 14 ноября 2026 г.",
+  updated: "Обновлено: 8 декабря 2026 г.",
   langLabel: "Язык",
   footer: "Harmonica Cheatsheet — Политика конфиденциальности",
   binding: "Этот перевод предоставлен для удобства понимания. Юридическую силу имеет только немецкая версия.",
@@ -571,16 +596,20 @@ T.ru = {
     { h: "Коротко", p: [
       "Harmonica Cheatsheet — это справочник для исполнителей на губной гармонике. Все вычисления и построения выполняются на вашем устройстве, и само приложение <strong>не отправляет никаких данных</strong>. Нет ни сервера разработчика, ни учётных записей, ни рекламы, ни аналитических библиотек. Персональные данные не собираются, не хранятся и не передаются."
     ]},
-    { h: "Микрофон в режиме упражнений", p: [
-      "В приложении есть режим упражнений: оно слушает через микрофон и показывает, какую ноту вы играете и насколько точно попадаете. Для этого оно один раз запрашивает разрешение <em>Микрофон</em>."
+    { h: "Микрофон: режим упражнений и прослушивание", p: [
+      "Приложение использует микрофон для двух функций: в <strong>режиме упражнений</strong> оно слушает и показывает, какую ноту вы играете и насколько точно попадаете. С функцией <strong>Слушать</strong> (экран «Гаммы», кнопка «Распознать») оно слушает песню, которая звучит поблизости, например из колонки, и предлагает подходящие гаммы. Для этого оно один раз запрашивает разрешение <em>Микрофон</em>."
     ], ul: [
-      "Микрофон работает <strong>только пока включён режим упражнений</strong>. Как только вы его выключите или выйдете из приложения, микрофон сразу освобождается.",
+      "Микрофон работает <strong>только пока включён режим упражнений или идёт прослушивание</strong>. Как только вы выключите режим упражнений либо остановите или закроете прослушивание, микрофон сразу освобождается. Кроме того, прослушивание само завершается не позднее чем через пять минут.",
       "<strong>Ничего не записывается и ничего не сохраняется.</strong> Сигнал анализируется в оперативной памяти короткими фрагментами для определения высоты тона, после чего отбрасывается.",
       "<strong>Ничего не передаётся.</strong> Анализ полностью выполняется на устройстве; звуковой сигнал его никогда не покидает.",
-      "Режим упражнений выключен, пока вы не включите его сами. Без него приложение вообще не запрашивает микрофон."
+      "Обе функции выключены, пока вы не запустите их сами. Без них приложение вообще не запрашивает микрофон."
+    ]},
+    { h: "Подбор гамм по файлу", p: [
+      "На экране «Гаммы» (кнопка «Распознать») приложение может также предложить гаммы по аудио- или видеофайлу. Файл вы выбираете сами в системном окне выбора файлов Android; так приложение получает доступ только к этому одному файлу, и никакие другие разрешения ему не нужны. Звуковая дорожка анализируется в оперативной памяти <strong>только на устройстве</strong>. <strong>Ничего не копируется, не сохраняется и не отправляется.</strong>",
+      "Если вы нажмёте на предложенную гамму, она выбирается так же, как любой другой вариант (и при необходимости сохраняется вместе с настройками, см. ниже). Имя файла и результаты анализа приложение не запоминает."
     ]},
     { h: "Какие данные остаются на устройстве", p: [
-      "Приложение сохраняет ваши настройки отображения локально на устройстве, используя встроенный механизм Android <em>DataStore</em>, — например выбранный язык интерфейса, цветовую схему, вид ряда с номерами отверстий, ваши собственные цвета и знаки для ступеней, а также сведения о том, был ли уже показан разовый совет.",
+      "Приложение сохраняет ваши настройки отображения локально на устройстве, используя встроенный механизм Android <em>DataStore</em>, — например выбранный язык интерфейса, цветовую схему, вид ряда с номерами отверстий, ваши собственные цвета и знаки для ступеней, созданные вами гаммы, последний показанный вид (в том числе гамму, взятую из прослушивания или из файла), а также сведения о том, был ли уже показан разовый совет.",
       "Это не персональные данные, и они не покидают ваше устройство. Если у вас включено резервное копирование Android, система сохранит их в вашем аккаунте Google вместе с данными других приложений; это функция операционной системы, а не приложения."
     ]},
     { h: "Разовая покупка в Google Play", p: [
@@ -588,7 +617,7 @@ T.ru = {
       "Платёжные данные обрабатывает исключительно Google; разработчик приложения не видит ни вашего имени, ни адреса, ни платёжного средства. К этой обработке применяется политика конфиденциальности Google: <a href=\"https://policies.google.com/privacy\">policies.google.com/privacy</a>."
     ]},
     { h: "Разрешения кратко", ul: [
-      "<strong>Микрофон</strong> — только для режима упражнений, см. выше.",
+      "<strong>Микрофон</strong> — только для режима упражнений и прослушивания, см. выше.",
       "<strong>Google Play Billing</strong> — чтобы приложение могло провести разовую покупку через приложение Play Маркет.",
       "<strong>Интернет и состояние сети</strong> — добавляются библиотекой покупок Google и используются только для проведения покупок через Google Play; само приложение через них данных не отправляет."
     ], p: [
@@ -612,7 +641,7 @@ T.ru = {
 T.ar = {
   name: "العربية", dir: "rtl",
   title: "سياسة الخصوصية",
-  updated: "آخر تحديث: 14 نوفمبر 2026",
+  updated: "آخر تحديث: 8 ديسمبر 2026",
   langLabel: "اللغة",
   footer: "Harmonica Cheatsheet — سياسة الخصوصية",
   binding: "هذه الترجمة مقدَّمة لتسهيل الفهم فقط. النسخة الألمانية وحدها هي المُلزِمة.",
@@ -626,16 +655,20 @@ T.ar = {
     { h: "باختصار", p: [
       "‏Harmonica Cheatsheet مرجع لعازفي الهارمونيكا. كل الحسابات والرسوم تتم على جهازك، والتطبيق نفسه <strong>لا يرسل أي بيانات</strong>. لا يوجد خادم للمطوِّر، ولا حسابات مستخدمين، ولا إعلانات، ولا برامج تحليل. لا تُجمع أي بيانات شخصية ولا تُخزَّن ولا تُنقل."
     ]},
-    { h: "الميكروفون في وضع التمرين", p: [
-      "يحتوي التطبيق على وضع تمرين: يستمع عبر الميكروفون ويُظهر النغمة التي تعزفها ومدى دقتها. ولهذا الغرض يطلب مرة واحدة إذن <em>الميكروفون</em>."
+    { h: "الميكروفون: وضع التمرين والاستماع", p: [
+      "يستخدم التطبيق الميكروفون لوظيفتين: في <strong>وضع التمرين</strong> يستمع ويُظهر النغمة التي تعزفها ومدى دقتها. ومع <strong>استمع</strong> (شاشة «السلالم»، زر «تعرّف») يستمع إلى أغنية تُشغَّل بالقرب منك، مثلًا من سماعة، ويقترح سلالم مناسبة. ولهذا الغرض يطلب مرة واحدة إذن <em>الميكروفون</em>."
     ], ul: [
-      "يعمل الميكروفون <strong>فقط ما دام وضع التمرين مُفعَّلًا</strong>. وبمجرد إيقافه أو مغادرة التطبيق يُحرَّر الميكروفون فورًا.",
+      "يعمل الميكروفون <strong>فقط ما دام وضع التمرين مُفعَّلًا أو الاستماع جاريًا</strong>. وبمجرد إيقاف وضع التمرين أو إنهاء الاستماع أو إغلاقه يُحرَّر الميكروفون فورًا. كما ينتهي الاستماع من تلقاء نفسه بعد خمس دقائق على الأكثر.",
       "<strong>لا يُسجَّل شيء ولا يُحفظ شيء.</strong> تُحلَّل الإشارة في الذاكرة على مقاطع قصيرة لتحديد طبقة الصوت، ثم تُهمَل.",
       "<strong>لا يُنقل شيء.</strong> يجري التحليل بالكامل على الجهاز؛ ولا تغادره الإشارة الصوتية أبدًا.",
-      "يبقى وضع التمرين مُطفأً ما لم تُفعِّله بنفسك. وبدونه لا يطلب التطبيق الميكروفون أصلًا."
+      "تبقى الوظيفتان مُطفأتين ما لم تبدأهما بنفسك. وبدونهما لا يطلب التطبيق الميكروفون أصلًا."
+    ]},
+    { h: "اقتراح السلالم من ملف", p: [
+      "يمكن للتطبيق في شاشة «السلالم» (زر «تعرّف») أيضًا اقتراح سلالم من ملف صوت أو فيديو. تختار الملف بنفسك في أداة اختيار الملفات في أندرويد؛ وبذلك لا يحصل التطبيق إلا على الوصول إلى هذا الملف وحده، ولا يحتاج إلى أي إذن آخر. يُحلَّل المسار الصوتي في الذاكرة <strong>على الجهاز فقط</strong>. <strong>لا يُنسخ شيء ولا يُحفظ شيء ولا يُرسَل شيء.</strong>",
+      "إذا لمستَ سلّمًا مقترحًا، يُضبط مثل أي اختيار آخر (ويُحفظ عند الاقتضاء مع الإعدادات، انظر أدناه). ولا يحتفظ التطبيق باسم الملف ولا بالتحليل."
     ]},
     { h: "ما الذي يُحفظ على الجهاز", p: [
-      "يحفظ التطبيق إعداداتك الخاصة بالعرض والمظهر محليًّا على جهازك عبر آلية <em>DataStore</em> المدمجة في أندرويد — مثل لغة الواجهة المختارة، ونظام الألوان، وطريقة عرض صف أرقام الفتحات، وألوانك ورموزك الخاصة بدرجات السلّم، وما إذا كان تلميح لمرة واحدة قد ظهر من قبل.",
+      "يحفظ التطبيق إعداداتك الخاصة بالعرض والمظهر محليًّا على جهازك عبر آلية <em>DataStore</em> المدمجة في أندرويد — مثل لغة الواجهة المختارة، ونظام الألوان، وطريقة عرض صف أرقام الفتحات، وألوانك ورموزك الخاصة بدرجات السلّم، والسلالم التي أنشأتها بنفسك، وآخر عرض ظهر (بما في ذلك سلّم تعتمده من الاستماع أو من ملف)، وما إذا كان تلميح لمرة واحدة قد ظهر من قبل.",
       "هذه ليست بيانات شخصية وهي لا تغادر جهازك. وإذا كنت قد فعَّلت النسخ الاحتياطي في أندرويد، فسيحفظها النظام في حساب Google الخاص بك مع بيانات التطبيقات الأخرى؛ وهذه وظيفة من وظائف نظام التشغيل لا من وظائف هذا التطبيق."
     ]},
     { h: "شراء لمرة واحدة عبر Google Play", p: [
@@ -643,7 +676,7 @@ T.ar = {
       "تعالج Google وحدها بيانات الدفع؛ ولا يرى مطوِّر هذا التطبيق اسمك ولا عنوانك ولا وسيلة الدفع الخاصة بك. وتسري على هذه المعالجة سياسة خصوصية Google: <a href=\"https://policies.google.com/privacy\">policies.google.com/privacy</a>."
     ]},
     { h: "الأذونات باختصار", ul: [
-      "<strong>الميكروفون</strong> — لوضع التمرين فقط، انظر أعلاه.",
+      "<strong>الميكروفون</strong> — لوضع التمرين والاستماع فقط، انظر أعلاه.",
       "<strong>Google Play Billing</strong> — ليتمكن التطبيق من إتمام الشراء لمرة واحدة عبر تطبيق متجر Play.",
       "<strong>الإنترنت وحالة الشبكة</strong> — تجلبهما مكتبة الشراء من Google ولا يُستخدمان إلا لإتمام عمليات الشراء مع Google Play؛ ولا يرسل التطبيق نفسه عبرهما أي بيانات."
     ], p: [
@@ -667,7 +700,7 @@ T.ar = {
 T.zh = {
   name: "中文", dir: "ltr",
   title: "隐私政策",
-  updated: "最后更新：2026 年 11 月 14 日",
+  updated: "最后更新：2026 年 12 月 8 日",
   langLabel: "语言",
   footer: "Harmonica Cheatsheet — 隐私政策",
   binding: "本译文仅供理解之便，具有法律约束力的仅为德文版本。",
@@ -681,16 +714,20 @@ T.zh = {
     { h: "简而言之", p: [
       "Harmonica Cheatsheet 是一款面向口琴演奏者的参考工具。所有计算和绘制都在您的设备上完成，本应用自身<strong>不发送任何数据</strong>。开发者没有服务器，应用没有用户账户、没有广告、也没有任何分析软件。本应用不收集、不存储、也不传输任何个人数据。"
     ]},
-    { h: "练习模式中的麦克风", p: [
-      "本应用有一个练习模式：它通过麦克风聆听，并显示您正在吹奏的音以及音准如何。为此它会一次性请求<em>麦克风</em>权限。"
+    { h: "麦克风：练习模式与聆听", p: [
+      "本应用在两项功能中使用麦克风：在<strong>练习模式</strong>中，它会聆听并显示您正在吹奏的音以及音准如何。在“音阶”界面（“识别”按钮）中使用<strong>聆听</strong>时，它会听取附近正在播放的歌曲（例如来自音箱），并推荐合适的音阶。为此它会一次性请求<em>麦克风</em>权限。"
     ], ul: [
-      "麦克风<strong>仅在练习模式开启期间</strong>工作。一旦关闭该模式或离开应用，麦克风会立即释放。",
+      "麦克风<strong>仅在练习模式开启或聆听进行期间</strong>工作。一旦关闭练习模式，或停止或关闭聆听，麦克风会立即释放。此外，聆听最多五分钟后会自动结束。",
       "<strong>不录制任何内容，也不保存任何内容。</strong>信号只在内存中被分成短片段用于分析音高，随后即被丢弃。",
       "<strong>不传输任何内容。</strong>分析完全在设备上进行；音频信号从不离开设备。",
-      "在您自己开启之前，练习模式始终处于关闭状态。未开启时，应用根本不会请求麦克风。"
+      "在您自己启动之前，这两项功能始终处于关闭状态。未使用它们时，应用根本不会请求麦克风。"
+    ]},
+    { h: "根据文件推荐音阶", p: [
+      "在“音阶”界面（“识别”按钮）中，应用还可以根据音频或视频文件推荐音阶。文件由您自己在 Android 的文件选择器中选取；应用因此只能访问这一个文件，不需要任何其他权限。音轨<strong>仅在设备上</strong>于内存中进行分析。<strong>不复制、不保存、不发送任何内容。</strong>",
+      "如果您点按某个推荐的音阶，它会像其他任何选择一样被设置（并视情况随设置一起保存，见下文）。应用不会记住文件名和分析结果。"
     ]},
     { h: "设备上保存了哪些数据", p: [
-      "本应用通过 Android 内置的 <em>DataStore</em> 机制，将您的显示与外观设置保存在设备本地——例如所选的界面语言、配色方案、孔号行的显示方式、您为各音级自定义的颜色与标记，以及某条一次性提示是否已经显示过。",
+      "本应用通过 Android 内置的 <em>DataStore</em> 机制，将您的显示与外观设置保存在设备本地——例如所选的界面语言、配色方案、孔号行的显示方式、您为各音级自定义的颜色与标记、您自己创建的音阶、最后显示的视图（包括您从聆听或文件中采用的音阶），以及某条一次性提示是否已经显示过。",
       "这些都不是个人数据，也不会离开您的设备。如果您启用了 Android 备份，系统会将它们与其他应用数据一起保存到您的 Google 账户；这是操作系统的功能，而非本应用的功能。"
     ]},
     { h: "在 Google Play 上一次性购买", p: [
@@ -698,7 +735,7 @@ T.zh = {
       "支付数据完全由 Google 处理；本应用的开发者看不到您的姓名、地址或支付方式。该处理适用 Google 自己的隐私政策：<a href=\"https://policies.google.com/privacy\">policies.google.com/privacy</a>。"
     ]},
     { h: "权限一览", ul: [
-      "<strong>麦克风</strong>——仅用于练习模式，见上文。",
+      "<strong>麦克风</strong>——仅用于练习模式和聆听，见上文。",
       "<strong>Google Play Billing</strong>——使应用能够通过 Play 商店应用完成一次性购买。",
       "<strong>网络和网络状态</strong>——由 Google 购买库带来，仅用于通过 Google Play 处理购买；应用自身不通过它们发送任何数据。"
     ], p: [
@@ -722,7 +759,7 @@ T.zh = {
 T.ja = {
   name: "日本語", dir: "ltr",
   title: "プライバシーポリシー",
-  updated: "最終更新: 2026年11月14日",
+  updated: "最終更新: 2026年12月8日",
   langLabel: "言語",
   footer: "Harmonica Cheatsheet — プライバシーポリシー",
   binding: "この翻訳は理解を助けるためのものです。法的な拘束力を持つのはドイツ語版のみです。",
@@ -736,16 +773,20 @@ T.ja = {
     { h: "要点", p: [
       "Harmonica Cheatsheet はハーモニカ奏者のための資料アプリです。計算も描画もすべて端末上で行われ、本アプリ自体は<strong>データを一切送信しません</strong>。提供者のサーバーはなく、ユーザーアカウントも、広告も、解析ソフトウェアもありません。個人データの収集・保存・送信は一切行いません。"
     ]},
-    { h: "練習モードでのマイク", p: [
-      "本アプリには練習モードがあります。マイクを通して音を聞き取り、いま鳴っている音と、その音程がどれだけ正確かを表示します。そのために <em>マイク</em> の権限を一度だけ求めます。"
+    { h: "練習モードと聴き取りでのマイク", p: [
+      "本アプリは2つの機能でマイクを使います。<strong>練習モード</strong>では、音を聞き取り、いま鳴っている音と、その音程がどれだけ正確かを表示します。<strong>聴き取る</strong>（「スケール」画面の「判別」ボタン）では、近くで流れている曲（たとえばスピーカーからの音）を聴き取り、合うスケールを提案します。そのために <em>マイク</em> の権限を一度だけ求めます。"
     ], ul: [
-      "マイクが動作するのは<strong>練習モードがオンの間だけ</strong>です。オフにするかアプリを離れると、マイクはただちに解放されます。",
+      "マイクが動作するのは<strong>練習モードがオンの間、または聴き取りの実行中だけ</strong>です。練習モードをオフにするか、聴き取りを終了するか閉じると、マイクはただちに解放されます。また、聴き取りは最長5分で自動的に終了します。",
       "<strong>録音も保存も一切行いません。</strong>信号はメモリ上で短い区間ごとに音高が調べられ、その後破棄されます。",
       "<strong>送信も一切行いません。</strong>解析は完全に端末内で行われ、音声信号が端末を出ることはありません。",
-      "練習モードは、自分でオンにするまでオフのままです。オンにしなければ、アプリはマイクを要求すらしません。"
+      "どちらの機能も、自分で開始するまでオフのままです。これらを使わなければ、アプリはマイクを要求すらしません。"
+    ]},
+    { h: "ファイルからスケールを提案", p: [
+      "「スケール」画面（「判別」ボタン）では、音声ファイルや動画ファイルからスケールを提案させることもできます。ファイルは Android のファイル選択画面で自分で選びます。これによりアプリがアクセスできるのはその1つのファイルだけで、ほかの権限は必要ありません。音声トラックは<strong>端末内だけで</strong>メモリ上で解析されます。<strong>コピー、保存、送信は一切行いません。</strong>",
+      "提案されたスケールをタップすると、ほかの選択と同じように設定されます（場合によっては設定と一緒に保存されます。下記参照）。ファイル名と解析結果はアプリに残りません。"
     ]},
     { h: "端末に保存されるもの", p: [
-      "本アプリは、Android 標準の <em>DataStore</em> の仕組みを使って、表示に関する設定を端末内にのみ保存します。たとえば、選択した表示言語、配色、穴番号の行の表示方法、音度ごとに自分で選んだ色や記号、一度きりのヒントを既に見たかどうかなどです。",
+      "本アプリは、Android 標準の <em>DataStore</em> の仕組みを使って、表示に関する設定を端末内にのみ保存します。たとえば、選択した表示言語、配色、穴番号の行の表示方法、音度ごとに自分で選んだ色や記号、自分で作成したスケール、最後に表示した画面（聴き取りやファイルから採用したスケールを含む）、一度きりのヒントを既に見たかどうかなどです。",
       "これらは個人データではなく、端末の外に出ることはありません。Android のバックアップを有効にしている場合は、他のアプリのデータと同様に Google アカウントへ保存されますが、それは OS の機能であって本アプリの機能ではありません。"
     ]},
     { h: "Google Play での買い切り購入", p: [
@@ -753,7 +794,7 @@ T.ja = {
       "支払い情報を扱うのは Google のみで、本アプリの提供者が氏名・住所・支払い方法を見ることはありません。その取り扱いには Google 自身のプライバシーポリシーが適用されます: <a href=\"https://policies.google.com/privacy\">policies.google.com/privacy</a>"
     ]},
     { h: "権限の一覧", ul: [
-      "<strong>マイク</strong> — 練習モード専用です（上記参照）。",
+      "<strong>マイク</strong> — 練習モードと聴き取り専用です（上記参照）。",
       "<strong>Google Play Billing</strong> — Play ストアアプリを通じて買い切り購入を処理するため。",
       "<strong>インターネットとネットワーク状態</strong> — Google の購入ライブラリに含まれ、Google Play での購入処理にのみ使われます。アプリ自体はこれを通じてデータを送信しません。"
     ], p: [
@@ -777,7 +818,7 @@ T.ja = {
 T.ko = {
   name: "한국어", dir: "ltr",
   title: "개인정보 처리방침",
-  updated: "최종 업데이트: 2026년 11월 14일",
+  updated: "최종 업데이트: 2026년 12월 8일",
   langLabel: "언어",
   footer: "Harmonica Cheatsheet — 개인정보 처리방침",
   binding: "이 번역은 이해를 돕기 위한 것입니다. 법적 효력을 갖는 것은 독일어판뿐입니다.",
@@ -791,16 +832,20 @@ T.ko = {
     { h: "요약", p: [
       "Harmonica Cheatsheet는 하모니카 연주자를 위한 참고 자료 앱입니다. 모든 계산과 그리기는 기기에서 이루어지며, 이 앱 자체는 <strong>어떤 데이터도 전송하지 않습니다</strong>. 제공자의 서버도, 사용자 계정도, 광고도, 분석 소프트웨어도 없습니다. 개인정보는 수집·저장·전송되지 않습니다."
     ]},
-    { h: "연습 모드의 마이크", p: [
-      "이 앱에는 연습 모드가 있습니다. 마이크로 소리를 듣고 지금 어떤 음을 불고 있는지, 음정이 얼마나 정확한지를 보여 줍니다. 이를 위해 <em>마이크</em> 권한을 한 번만 요청합니다."
+    { h: "마이크: 연습 모드와 듣기", p: [
+      "이 앱은 두 가지 기능에 마이크를 사용합니다. <strong>연습 모드</strong>에서는 소리를 듣고 지금 어떤 음을 불고 있는지, 음정이 얼마나 정확한지를 보여 줍니다. <strong>듣기</strong>(\"스케일\" 화면, \"인식\" 버튼)에서는 근처에서 재생되는 노래(예: 스피커에서 나오는 소리)를 듣고 어울리는 스케일을 제안합니다. 이를 위해 <em>마이크</em> 권한을 한 번만 요청합니다."
     ], ul: [
-      "마이크는 <strong>연습 모드가 켜져 있는 동안에만</strong> 작동합니다. 모드를 끄거나 앱을 벗어나면 마이크는 즉시 해제됩니다.",
+      "마이크는 <strong>연습 모드가 켜져 있거나 듣기가 진행 중인 동안에만</strong> 작동합니다. 연습 모드를 끄거나, 듣기를 끝내거나 닫으면 마이크는 즉시 해제됩니다. 또한 듣기는 최대 5분이 지나면 저절로 끝납니다.",
       "<strong>아무것도 녹음하지 않고 아무것도 저장하지 않습니다.</strong> 신호는 메모리에서 짧은 구간으로 나뉘어 음높이만 분석된 뒤 폐기됩니다.",
       "<strong>아무것도 전송하지 않습니다.</strong> 분석은 전적으로 기기에서 이루어지며, 음성 신호는 기기를 벗어나지 않습니다.",
-      "연습 모드는 직접 켜기 전까지 꺼져 있습니다. 켜지 않으면 앱은 마이크를 요청조차 하지 않습니다."
+      "두 기능 모두 직접 시작하기 전까지 꺼져 있습니다. 이 기능들을 쓰지 않으면 앱은 마이크를 요청조차 하지 않습니다."
+    ]},
+    { h: "파일로 스케일 제안받기", p: [
+      "\"스케일\" 화면(\"인식\" 버튼)에서는 오디오 또는 동영상 파일을 바탕으로 스케일을 제안받을 수도 있습니다. 파일은 Android 파일 선택기에서 직접 고릅니다. 이렇게 하면 앱은 그 파일 하나에만 접근할 수 있으며 다른 권한은 필요하지 않습니다. 오디오 트랙은 <strong>기기에서만</strong> 메모리 안에서 분석됩니다. <strong>아무것도 복사하거나 저장하거나 전송하지 않습니다.</strong>",
+      "제안된 스케일을 탭하면 다른 선택과 마찬가지로 설정됩니다(경우에 따라 설정과 함께 저장됨, 아래 참조). 앱은 파일 이름과 분석 결과를 기억하지 않습니다."
     ]},
     { h: "기기에 저장되는 것", p: [
-      "이 앱은 Android에 내장된 <em>DataStore</em> 기능을 이용해 표시 및 외관 설정을 기기 안에만 저장합니다. 예를 들어 선택한 표시 언어, 색 구성, 구멍 번호 행의 표시 방식, 음계 단계별로 직접 고른 색과 기호, 일회성 안내를 이미 보았는지 여부 등입니다.",
+      "이 앱은 Android에 내장된 <em>DataStore</em> 기능을 이용해 표시 및 외관 설정을 기기 안에만 저장합니다. 예를 들어 선택한 표시 언어, 색 구성, 구멍 번호 행의 표시 방식, 음계 단계별로 직접 고른 색과 기호, 직접 만든 스케일, 마지막으로 표시된 화면(듣기나 파일에서 가져온 스케일 포함), 일회성 안내를 이미 보았는지 여부 등입니다.",
       "이는 개인정보가 아니며 기기를 벗어나지 않습니다. Android 백업을 켜 두었다면 다른 앱 데이터와 함께 Google 계정에 저장되지만, 그것은 운영체제의 기능이지 이 앱의 기능이 아닙니다."
     ]},
     { h: "Google Play 일회성 구매", p: [
@@ -808,7 +853,7 @@ T.ko = {
       "결제 정보는 오직 Google이 처리하며, 이 앱의 제공자는 이름도 주소도 결제 수단도 볼 수 없습니다. 해당 처리에는 Google의 개인정보처리방침이 적용됩니다: <a href=\"https://policies.google.com/privacy\">policies.google.com/privacy</a>"
     ]},
     { h: "권한 한눈에 보기", ul: [
-      "<strong>마이크</strong> — 연습 모드에만 사용합니다(위 참조).",
+      "<strong>마이크</strong> — 연습 모드와 듣기에만 사용합니다(위 참조).",
       "<strong>Google Play Billing</strong> — Play 스토어 앱을 통해 일회성 구매를 처리하기 위해 필요합니다.",
       "<strong>인터넷 및 네트워크 상태</strong> — Google 구매 라이브러리에 포함되어 있으며 Google Play 구매 처리에만 사용됩니다. 앱 자체는 이를 통해 데이터를 전송하지 않습니다."
     ], p: [
@@ -832,7 +877,7 @@ T.ko = {
 T.hi = {
   name: "हिन्दी", dir: "ltr",
   title: "गोपनीयता नीति",
-  updated: "अंतिम अद्यतन: 14 नवंबर 2026",
+  updated: "अंतिम अद्यतन: 8 दिसंबर 2026",
   langLabel: "भाषा",
   footer: "Harmonica Cheatsheet — गोपनीयता नीति",
   binding: "यह अनुवाद केवल समझने की सुविधा के लिए है। कानूनी रूप से बाध्यकारी केवल जर्मन संस्करण है।",
@@ -846,16 +891,20 @@ T.hi = {
     { h: "संक्षेप में", p: [
       "Harmonica Cheatsheet हारमोनिका बजाने वालों के लिए एक संदर्भ ऐप है। सारी गणना और चित्रण आपके ही उपकरण पर होता है, और ऐप स्वयं <strong>कोई डेटा नहीं भेजता</strong>। न प्रदाता का कोई सर्वर है, न उपयोगकर्ता खाते, न विज्ञापन, न कोई विश्लेषण सॉफ़्टवेयर। कोई भी व्यक्तिगत डेटा एकत्र, संग्रहीत या प्रेषित नहीं किया जाता।"
     ]},
-    { h: "अभ्यास मोड में माइक्रोफ़ोन", p: [
-      "ऐप में एक अभ्यास मोड है: यह माइक्रोफ़ोन से सुनता है और दिखाता है कि आप कौन-सा स्वर बजा रहे हैं और वह कितना सटीक है। इसके लिए यह एक बार <em>माइक्रोफ़ोन</em> की अनुमति माँगता है।"
+    { h: "माइक्रोफ़ोन: अभ्यास मोड और सुनना", p: [
+      "ऐप दो सुविधाओं के लिए माइक्रोफ़ोन का उपयोग करता है: <strong>अभ्यास मोड</strong> में यह सुनता है और दिखाता है कि आप कौन-सा स्वर बजा रहे हैं और वह कितना सटीक है। <strong>सुनें</strong> (“स्केल” स्क्रीन, “पहचानें” बटन) से यह आसपास चल रहे किसी गीत को, जैसे किसी स्पीकर से, सुनता है और उपयुक्त स्केल सुझाता है। इसके लिए यह एक बार <em>माइक्रोफ़ोन</em> की अनुमति माँगता है।"
     ], ul: [
-      "माइक्रोफ़ोन <strong>केवल तब तक चलता है जब अभ्यास मोड चालू हो</strong>। उसे बंद करते ही या ऐप छोड़ते ही माइक्रोफ़ोन तुरंत मुक्त कर दिया जाता है।",
+      "माइक्रोफ़ोन <strong>केवल तब तक चलता है जब अभ्यास मोड चालू हो या सुनना जारी हो</strong>। अभ्यास मोड बंद करते ही, या सुनना रोकते या बंद करते ही माइक्रोफ़ोन तुरंत मुक्त कर दिया जाता है। इसके अलावा सुनना अधिकतम पाँच मिनट बाद अपने आप रुक जाता है।",
       "<strong>कुछ भी रिकॉर्ड नहीं किया जाता और कुछ भी संग्रहीत नहीं किया जाता।</strong> संकेत को स्मृति में छोटे-छोटे खंडों में केवल स्वरमान के लिए जाँचा जाता है और फिर हटा दिया जाता है।",
       "<strong>कुछ भी प्रेषित नहीं किया जाता।</strong> विश्लेषण पूरी तरह उपकरण पर ही होता है; ध्वनि संकेत उसे कभी नहीं छोड़ता।",
-      "जब तक आप स्वयं चालू न करें, अभ्यास मोड बंद रहता है। उसके बिना ऐप माइक्रोफ़ोन माँगता तक नहीं।"
+      "जब तक आप स्वयं शुरू न करें, दोनों सुविधाएँ बंद रहती हैं। उनके बिना ऐप माइक्रोफ़ोन माँगता तक नहीं।"
+    ]},
+    { h: "फ़ाइल से स्केल सुझाना", p: [
+      "“स्केल” स्क्रीन (“पहचानें” बटन) पर ऐप किसी ऑडियो या वीडियो फ़ाइल से भी स्केल सुझा सकता है। फ़ाइल आप स्वयं Android के फ़ाइल चयनकर्ता में चुनते हैं; इससे ऐप को केवल उसी एक फ़ाइल तक पहुँच मिलती है और किसी अन्य अनुमति की आवश्यकता नहीं होती। ऑडियो ट्रैक का विश्लेषण मेमोरी में <strong>केवल उपकरण पर</strong> होता है। <strong>कुछ भी कॉपी, संग्रहीत या भेजा नहीं जाता।</strong>",
+      "किसी सुझाए गए स्केल पर टैप करने पर वह किसी भी अन्य चुनाव की तरह सेट हो जाता है (और ज़रूरत हो तो सेटिंग्स के साथ सहेजा जाता है, नीचे देखें)। फ़ाइल का नाम और विश्लेषण ऐप याद नहीं रखता।"
     ]},
     { h: "उपकरण पर क्या रखा जाता है", p: [
-      "ऐप आपकी प्रदर्शन और रूप-रंग संबंधी सेटिंग्स Android की अंतर्निहित <em>DataStore</em> सुविधा से आपके उपकरण पर ही रखता है — जैसे चुनी गई प्रदर्शन भाषा, रंग योजना, छिद्र-संख्या पंक्ति का स्वरूप, स्वर-श्रेणियों के लिए आपके अपने रंग और चिह्न, और यह कि कोई एक-बार दिखने वाला संकेत पहले देखा जा चुका है या नहीं।",
+      "ऐप आपकी प्रदर्शन और रूप-रंग संबंधी सेटिंग्स Android की अंतर्निहित <em>DataStore</em> सुविधा से आपके उपकरण पर ही रखता है — जैसे चुनी गई प्रदर्शन भाषा, रंग योजना, छिद्र-संख्या पंक्ति का स्वरूप, स्वर-श्रेणियों के लिए आपके अपने रंग और चिह्न, आपके द्वारा बनाए गए स्केल, आख़िरी बार दिखाया गया दृश्य (सुनने या किसी फ़ाइल से अपनाया गया स्केल भी), और यह कि कोई एक-बार दिखने वाला संकेत पहले देखा जा चुका है या नहीं।",
       "यह व्यक्तिगत डेटा नहीं है और यह आपके उपकरण से बाहर नहीं जाता। यदि आपने Android बैकअप चालू कर रखा है, तो सिस्टम इसे अन्य ऐप डेटा के साथ आपके Google खाते में सहेजता है; यह संचालन तंत्र की सुविधा है, इस ऐप की नहीं।"
     ]},
     { h: "Google Play पर एक बार की ख़रीद", p: [
@@ -863,7 +912,7 @@ T.hi = {
       "भुगतान संबंधी डेटा केवल Google संसाधित करता है; इस ऐप के प्रदाता को न आपका नाम दिखता है, न पता, न भुगतान का साधन। उस पर Google की अपनी गोपनीयता नीति लागू होती है: <a href=\"https://policies.google.com/privacy\">policies.google.com/privacy</a>"
     ]},
     { h: "अनुमतियाँ एक नज़र में", ul: [
-      "<strong>माइक्रोफ़ोन</strong> — केवल अभ्यास मोड के लिए, ऊपर देखें।",
+      "<strong>माइक्रोफ़ोन</strong> — केवल अभ्यास मोड और सुनने के लिए, ऊपर देखें।",
       "<strong>Google Play Billing</strong> — ताकि ऐप Play Store ऐप के ज़रिए एक बार की ख़रीद पूरी कर सके।",
       "<strong>इंटरनेट और नेटवर्क स्थिति</strong> — Google की ख़रीद लाइब्रेरी के साथ आती हैं और केवल Google Play के साथ ख़रीद पूरी करने के लिए इस्तेमाल होती हैं; ऐप स्वयं इनके ज़रिए कोई डेटा नहीं भेजता।"
     ], p: [
@@ -887,7 +936,7 @@ T.hi = {
 T.pl = {
   name: "Polski", dir: "ltr",
   title: "Polityka prywatności",
-  updated: "Ostatnia aktualizacja: 14 listopada 2026",
+  updated: "Ostatnia aktualizacja: 8 grudnia 2026",
   langLabel: "Język",
   footer: "Harmonica Cheatsheet — Polityka prywatności",
   binding: "To tłumaczenie służy wyłącznie ułatwieniu zrozumienia. Wiążąca jest jedynie wersja niemiecka.",
@@ -901,16 +950,20 @@ T.pl = {
     { h: "W skrócie", p: [
       "Harmonica Cheatsheet to podręczny informator dla grających na harmonijce ustnej. Wszystko jest obliczane i rysowane na Twoim urządzeniu, a sama aplikacja <strong>nie wysyła żadnych danych</strong>. Nie istnieje żaden serwer dostawcy, nie ma kont użytkowników, reklam ani oprogramowania analitycznego. Żadne dane osobowe nie są zbierane, przechowywane ani przesyłane."
     ]},
-    { h: "Mikrofon w trybie ćwiczeń", p: [
-      "Aplikacja ma tryb ćwiczeń: słucha przez mikrofon i pokazuje, jaki dźwięk grasz i jak dokładnie go trafiasz. W tym celu jednorazowo prosi o uprawnienie <em>mikrofon</em>."
+    { h: "Mikrofon: tryb ćwiczeń i słuchanie", p: [
+      "Aplikacja używa mikrofonu w dwóch funkcjach: w <strong>trybie ćwiczeń</strong> słucha i pokazuje, jaki dźwięk grasz i jak dokładnie go trafiasz. Po wybraniu <strong>Słuchaj</strong> (ekran „Skale”, przycisk „Rozpoznaj”) słucha utworu, który leci w pobliżu, na przykład z głośnika, i proponuje pasujące skale. W tym celu jednorazowo prosi o uprawnienie <em>mikrofon</em>."
     ], ul: [
-      "Mikrofon działa <strong>tylko dopóki tryb ćwiczeń jest włączony</strong>. Po jego wyłączeniu lub opuszczeniu aplikacji mikrofon zostaje natychmiast zwolniony.",
+      "Mikrofon działa <strong>tylko dopóki tryb ćwiczeń jest włączony lub trwa słuchanie</strong>. Po wyłączeniu trybu ćwiczeń albo zakończeniu lub zamknięciu słuchania mikrofon zostaje natychmiast zwolniony. Słuchanie kończy się ponadto samo najpóźniej po pięciu minutach.",
       "<strong>Nic nie jest nagrywane ani zapisywane.</strong> Sygnał jest analizowany w pamięci, w krótkich fragmentach, wyłącznie pod kątem wysokości dźwięku, a następnie odrzucany.",
       "<strong>Nic nie jest przesyłane.</strong> Analiza odbywa się w całości na urządzeniu; sygnał dźwiękowy nigdy go nie opuszcza.",
-      "Tryb ćwiczeń pozostaje wyłączony, dopóki sam go nie włączysz. Bez niego aplikacja w ogóle nie prosi o mikrofon."
+      "Obie funkcje pozostają wyłączone, dopóki sam ich nie uruchomisz. Bez nich aplikacja w ogóle nie prosi o mikrofon."
+    ]},
+    { h: "Propozycje skal z pliku", p: [
+      "Na ekranie „Skale” (przycisk „Rozpoznaj”) aplikacja może też zaproponować skale na podstawie pliku audio lub wideo. Plik wybierasz sam w systemowym oknie wyboru plików Androida; dzięki temu aplikacja ma dostęp tylko do tego jednego pliku i nie potrzebuje żadnego dodatkowego uprawnienia. Ścieżka dźwiękowa jest analizowana w pamięci <strong>wyłącznie na urządzeniu</strong>. <strong>Nic nie jest kopiowane, zapisywane ani wysyłane.</strong>",
+      "Gdy dotkniesz proponowanej skali, zostanie ona ustawiona jak każdy inny wybór (i w razie potrzeby zapisana razem z ustawieniami, patrz niżej). Nazwy pliku ani wyniku analizy aplikacja nie zapamiętuje."
     ]},
     { h: "Co jest przechowywane na urządzeniu", p: [
-      "Aplikacja zapisuje Twoje ustawienia wyświetlania i wyglądu lokalnie na urządzeniu, korzystając z wbudowanego mechanizmu Androida <em>DataStore</em> — na przykład wybrany język interfejsu, schemat kolorów, sposób przedstawienia wiersza z numerami kanałów, Twoje własne kolory i znaki dla stopni skali oraz to, czy jednorazowa wskazówka została już zobaczona.",
+      "Aplikacja zapisuje Twoje ustawienia wyświetlania i wyglądu lokalnie na urządzeniu, korzystając z wbudowanego mechanizmu Androida <em>DataStore</em> — na przykład wybrany język interfejsu, schemat kolorów, sposób przedstawienia wiersza z numerami kanałów, Twoje własne kolory i znaki dla stopni skali, utworzone przez Ciebie skale, ostatnio wyświetlany widok (także skalę przejętą ze słuchania lub z pliku) oraz to, czy jednorazowa wskazówka została już zobaczona.",
       "Nie są to dane osobowe i nie opuszczają Twojego urządzenia. Jeśli masz włączoną kopię zapasową Androida, system zapisuje je na Twoim koncie Google razem z danymi innych aplikacji; jest to funkcja systemu operacyjnego, a nie tej aplikacji."
     ]},
     { h: "Jednorazowy zakup w Google Play", p: [
@@ -918,7 +971,7 @@ T.pl = {
       "Dane płatnicze przetwarza wyłącznie Google; dostawca tej aplikacji nie widzi ani Twojego imienia i nazwiska, ani adresu, ani metody płatności. Do tego przetwarzania stosuje się własna polityka prywatności Google: <a href=\"https://policies.google.com/privacy\">policies.google.com/privacy</a>."
     ]},
     { h: "Uprawnienia w skrócie", ul: [
-      "<strong>Mikrofon</strong> — wyłącznie do trybu ćwiczeń, patrz wyżej.",
+      "<strong>Mikrofon</strong> — wyłącznie do trybu ćwiczeń i słuchania, patrz wyżej.",
       "<strong>Google Play Billing</strong> — aby aplikacja mogła obsłużyć jednorazowy zakup przez aplikację Sklep Play.",
       "<strong>Internet i stan sieci</strong> — pochodzą z biblioteki zakupów Google i służą wyłącznie do obsługi zakupów w Google Play; sama aplikacja nie wysyła przez nie żadnych danych."
     ], p: [
@@ -942,7 +995,7 @@ T.pl = {
 T.cs = {
   name: "Čeština", dir: "ltr",
   title: "Zásady ochrany osobních údajů",
-  updated: "Poslední aktualizace: 14. listopadu 2026",
+  updated: "Poslední aktualizace: 8. prosince 2026",
   langLabel: "Jazyk",
   footer: "Harmonica Cheatsheet — Zásady ochrany osobních údajů",
   binding: "Tento překlad slouží pouze pro snazší porozumění. Závazné je výhradně německé znění.",
@@ -956,16 +1009,20 @@ T.cs = {
     { h: "Stručně", p: [
       "Harmonica Cheatsheet je příručka pro hráče na foukací harmoniku. Vše se počítá a vykresluje přímo ve vašem zařízení a aplikace sama <strong>neodesílá žádná data</strong>. Neexistuje žádný server poskytovatele, žádné uživatelské účty, žádná reklama ani analytický software. Žádné osobní údaje se neshromažďují, neukládají ani nepřenášejí."
     ]},
-    { h: "Mikrofon v režimu cvičení", p: [
-      "Aplikace má režim cvičení: poslouchá přes mikrofon a ukazuje, který tón právě hrajete a jak přesně jej trefujete. K tomu si jednorázově vyžádá oprávnění <em>mikrofon</em>."
+    { h: "Mikrofon: režim cvičení a poslech", p: [
+      "Aplikace používá mikrofon pro dvě funkce: v <strong>režimu cvičení</strong> poslouchá a ukazuje, který tón právě hrajete a jak přesně jej trefujete. S funkcí <strong>Poslouchat</strong> (obrazovka „Stupnice“, tlačítko „Rozpoznat“) poslouchá skladbu, která hraje poblíž, například z reproduktoru, a navrhne vhodné stupnice. K tomu si jednorázově vyžádá oprávnění <em>mikrofon</em>."
     ], ul: [
-      "Mikrofon běží <strong>jen po dobu, kdy je režim cvičení zapnutý</strong>. Jakmile jej vypnete nebo aplikaci opustíte, mikrofon se okamžitě uvolní.",
+      "Mikrofon běží <strong>jen po dobu, kdy je režim cvičení zapnutý nebo probíhá poslech</strong>. Jakmile režim cvičení vypnete nebo poslech ukončíte či zavřete, mikrofon se okamžitě uvolní. Poslech navíc sám skončí nejpozději po pěti minutách.",
       "<strong>Nic se nenahrává a nic se neukládá.</strong> Signál se v paměti po krátkých úsecích zkoumá jen kvůli výšce tónu a poté se zahodí.",
       "<strong>Nic se nepřenáší.</strong> Vyhodnocení probíhá zcela v zařízení; zvukový signál je nikdy neopustí.",
-      "Režim cvičení zůstává vypnutý, dokud jej sami nezapnete. Bez něj si aplikace o mikrofon vůbec neřekne."
+      "Obě funkce zůstávají vypnuté, dokud je sami nespustíte. Bez nich si aplikace o mikrofon vůbec neřekne."
+    ]},
+    { h: "Návrh stupnic ze souboru", p: [
+      "Na obrazovce „Stupnice“ (tlačítko „Rozpoznat“) umí aplikace navrhnout stupnice také ze zvukového nebo video souboru. Soubor si sami vyberete v systémovém výběru souborů Androidu; aplikace tím získá přístup jen k tomuto jednomu souboru a nepotřebuje žádné další oprávnění. Zvuková stopa se vyhodnocuje v paměti <strong>pouze v zařízení</strong>. <strong>Nic se nekopíruje, neukládá ani neodesílá.</strong>",
+      "Když klepnete na navrženou stupnici, nastaví se jako kterákoli jiná volba (a případně se uloží spolu s nastavením, viz níže). Název souboru ani výsledek analýzy si aplikace nepamatuje."
     ]},
     { h: "Co zůstává v zařízení", p: [
-      "Aplikace ukládá vaše nastavení zobrazení a vzhledu místně ve vašem zařízení pomocí vestavěné funkce Androidu <em>DataStore</em> — například zvolený jazyk rozhraní, barevné schéma, podobu řádku s čísly kanálů, vaše vlastní barvy a značky pro stupně a to, zda už byla jednorázová nápověda zobrazena.",
+      "Aplikace ukládá vaše nastavení zobrazení a vzhledu místně ve vašem zařízení pomocí vestavěné funkce Androidu <em>DataStore</em> — například zvolený jazyk rozhraní, barevné schéma, podobu řádku s čísly kanálů, vaše vlastní barvy a značky pro stupně, stupnice, které jste si sami vytvořili, naposledy zobrazený pohled (i stupnici převzatou z poslechu nebo ze souboru) a to, zda už byla jednorázová nápověda zobrazena.",
       "Nejde o osobní údaje a vaše zařízení neopouštějí. Máte-li zapnuté zálohování Androidu, systém je uloží spolu s daty ostatních aplikací do vašeho účtu Google; to je funkce operačního systému, nikoli této aplikace."
     ]},
     { h: "Jednorázový nákup na Google Play", p: [
@@ -973,7 +1030,7 @@ T.cs = {
       "Platební údaje zpracovává výhradně Google; poskytovatel této aplikace nevidí vaše jméno, adresu ani platební prostředek. Na toto zpracování se vztahují vlastní zásady ochrany osobních údajů společnosti Google: <a href=\"https://policies.google.com/privacy\">policies.google.com/privacy</a>."
     ]},
     { h: "Oprávnění v přehledu", ul: [
-      "<strong>Mikrofon</strong> — pouze pro režim cvičení, viz výše.",
+      "<strong>Mikrofon</strong> — pouze pro režim cvičení a poslech, viz výše.",
       "<strong>Google Play Billing</strong> — aby aplikace mohla zpracovat jednorázový nákup přes aplikaci Obchod Play.",
       "<strong>Internet a stav sítě</strong> — přináší je knihovna pro nákupy od Googlu a slouží jen ke zpracování nákupů přes Google Play; aplikace sama jejich prostřednictvím žádná data neodesílá."
     ], p: [
@@ -997,7 +1054,7 @@ T.cs = {
 T.nb = {
   name: "Norsk", dir: "ltr",
   title: "Personvernerklæring",
-  updated: "Sist oppdatert: 14. november 2026",
+  updated: "Sist oppdatert: 8. desember 2026",
   langLabel: "Språk",
   footer: "Harmonica Cheatsheet — Personvernerklæring",
   binding: "Denne oversettelsen er ment som en hjelp til forståelsen. Bare den tyske versjonen er bindende.",
@@ -1011,16 +1068,20 @@ T.nb = {
     { h: "Kort sagt", p: [
       "Harmonica Cheatsheet er et oppslagsverk for munnspillere. Alt regnes ut og tegnes på enheten din, og appen selv <strong>sender ingen data</strong>. Det finnes ingen server hos leverandøren, ingen brukerkontoer, ingen reklame og ingen analyseprogramvare. Ingen personopplysninger samles inn, lagres eller overføres."
     ]},
-    { h: "Mikrofonen i øvingsmodus", p: [
-      "Appen har en øvingsmodus: den lytter gjennom mikrofonen og viser hvilken tone du spiller og hvor nøyaktig du treffer den. Til dette ber den én gang om tillatelsen <em>mikrofon</em>."
+    { h: "Mikrofonen: øvingsmodus og lytting", p: [
+      "Appen bruker mikrofonen til to funksjoner: I <strong>øvingsmodus</strong> lytter den og viser hvilken tone du spiller og hvor nøyaktig du treffer den. Med <strong>Lytt</strong> (skjermen «Skalaer», knappen «Gjenkjenn») lytter den til en låt som spilles i nærheten, for eksempel fra en høyttaler, og foreslår passende skalaer. Til dette ber den én gang om tillatelsen <em>mikrofon</em>."
     ], ul: [
-      "Mikrofonen er i bruk <strong>bare så lenge øvingsmodus er slått på</strong>. Slår du den av eller forlater appen, frigis mikrofonen umiddelbart.",
+      "Mikrofonen er i bruk <strong>bare så lenge øvingsmodus er slått på eller lyttingen pågår</strong>. Slår du av øvingsmodus, eller avslutter eller lukker lyttingen, frigis mikrofonen umiddelbart. Lyttingen stopper dessuten av seg selv etter høyst fem minutter.",
       "<strong>Ingenting tas opp og ingenting lagres.</strong> Signalet undersøkes i minnet i korte avsnitt bare for tonehøyden, og forkastes deretter.",
       "<strong>Ingenting overføres.</strong> Analysen skjer i sin helhet på enheten; lydsignalet forlater den aldri.",
-      "Øvingsmodus er avslått til du slår den på selv. Uten den ber appen ikke engang om mikrofonen."
+      "Begge funksjonene er avslått til du starter dem selv. Uten dem ber appen ikke engang om mikrofonen."
+    ]},
+    { h: "Skalaforslag fra en fil", p: [
+      "På skjermen «Skalaer» (knappen «Gjenkjenn») kan appen også foreslå skalaer ut fra en lyd- eller videofil. Du velger selv filen i Androids filvelger; appen får dermed bare tilgang til akkurat den ene filen og trenger ingen ytterligere tillatelse. Lydsporet analyseres i minnet <strong>bare på enheten</strong>. <strong>Ingenting kopieres, lagres eller sendes.</strong>",
+      "Trykker du på en foreslått skala, stilles den inn som et hvilket som helst annet valg (og lagres eventuelt sammen med innstillingene, se nedenfor). Filnavnet og analysen tar ikke appen vare på."
     ]},
     { h: "Hva som ligger på enheten", p: [
-      "Appen lagrer visnings- og utseendeinnstillingene dine lokalt på enheten ved hjelp av Androids innebygde <em>DataStore</em>-funksjon — for eksempel valgt visningsspråk, fargevalg, hvordan raden med hullnumre vises, dine egne farger og tegn for skalatrinnene, og om et engangstips allerede er sett.",
+      "Appen lagrer visnings- og utseendeinnstillingene dine lokalt på enheten ved hjelp av Androids innebygde <em>DataStore</em>-funksjon — for eksempel valgt visningsspråk, fargevalg, hvordan raden med hullnumre vises, dine egne farger og tegn for skalatrinnene, skalaer du har laget selv, den sist viste visningen (også en skala du overtar fra lyttingen eller fra en fil), og om et engangstips allerede er sett.",
       "Dette er ikke personopplysninger, og de forlater ikke enheten din. Har du slått på Android-sikkerhetskopiering, lagrer Android dem i Google-kontoen din sammen med andre appdata; det er en funksjon i operativsystemet, ikke i denne appen."
     ]},
     { h: "Engangskjøp i Google Play", p: [
@@ -1028,7 +1089,7 @@ T.nb = {
       "Betalingsopplysninger behandles utelukkende av Google; leverandøren av denne appen ser verken navn, adresse eller betalingsmiddel. For den behandlingen gjelder Googles egen personvernerklæring: <a href=\"https://policies.google.com/privacy\">policies.google.com/privacy</a>."
     ]},
     { h: "Tillatelser i korthet", ul: [
-      "<strong>Mikrofon</strong> — bare til øvingsmodus, se ovenfor.",
+      "<strong>Mikrofon</strong> — bare til øvingsmodus og lytting, se ovenfor.",
       "<strong>Google Play Billing</strong> — slik at appen kan håndtere engangskjøpet via Play Butikk-appen.",
       "<strong>Internett og nettverksstatus</strong> — følger med Googles kjøpsbibliotek og brukes bare til å håndtere kjøp med Google Play; appen selv sender ingen data gjennom dem."
     ], p: [
@@ -1052,7 +1113,7 @@ T.nb = {
 T.fi = {
   name: "Suomi", dir: "ltr",
   title: "Tietosuojaseloste",
-  updated: "Viimeksi päivitetty: 14. marraskuuta 2026",
+  updated: "Viimeksi päivitetty: 8. joulukuuta 2026",
   langLabel: "Kieli",
   footer: "Harmonica Cheatsheet — Tietosuojaseloste",
   binding: "Tämä käännös on tarkoitettu ymmärtämisen helpottamiseksi. Sitova on ainoastaan saksankielinen versio.",
@@ -1066,16 +1127,20 @@ T.fi = {
     { h: "Lyhyesti", p: [
       "Harmonica Cheatsheet on hakuteos huuliharpunsoittajille. Kaikki lasketaan ja piirretään laitteellasi, eikä sovellus itse <strong>lähetä mitään tietoja</strong>. Palveluntarjoajalla ei ole palvelinta, eikä sovelluksessa ole käyttäjätilejä, mainoksia tai analytiikkaohjelmistoa. Henkilötietoja ei kerätä, tallenneta eikä siirretä."
     ]},
-    { h: "Mikrofoni harjoitustilassa", p: [
-      "Sovelluksessa on harjoitustila: se kuuntelee mikrofonin kautta ja näyttää, mitä säveltä soitat ja kuinka tarkasti se osuu. Tätä varten se pyytää kerran <em>mikrofonin</em> käyttöoikeuden."
+    { h: "Mikrofoni: harjoitustila ja kuuntelu", p: [
+      "Sovellus käyttää mikrofonia kahteen toimintoon: <strong>harjoitustilassa</strong> se kuuntelee ja näyttää, mitä säveltä soitat ja kuinka tarkasti se osuu. <strong>Kuuntele</strong>-toiminnolla (näkymä ”Asteikot”, painike ”Tunnista”) se kuuntelee kappaletta, joka soi lähellä, esimerkiksi kaiuttimesta, ja ehdottaa sopivia asteikkoja. Tätä varten se pyytää kerran <em>mikrofonin</em> käyttöoikeuden."
     ], ul: [
-      "Mikrofoni on käytössä <strong>vain niin kauan kuin harjoitustila on päällä</strong>. Kun suljet sen tai poistut sovelluksesta, mikrofoni vapautetaan välittömästi.",
+      "Mikrofoni on käytössä <strong>vain niin kauan kuin harjoitustila on päällä tai kuuntelu on käynnissä</strong>. Kun kytket harjoitustilan pois päältä tai lopetat tai suljet kuuntelun, mikrofoni vapautetaan välittömästi. Lisäksi kuuntelu päättyy itsestään viimeistään viiden minuutin kuluttua.",
       "<strong>Mitään ei tallenneta eikä säilytetä.</strong> Signaalia tutkitaan muistissa lyhyinä jaksoina vain sävelkorkeuden osalta, minkä jälkeen se hylätään.",
       "<strong>Mitään ei siirretä.</strong> Analyysi tapahtuu kokonaan laitteella; äänisignaali ei koskaan poistu siltä.",
-      "Harjoitustila pysyy pois päältä, kunnes kytket sen itse päälle. Ilman sitä sovellus ei edes pyydä mikrofonia."
+      "Molemmat toiminnot pysyvät pois päältä, kunnes käynnistät ne itse. Ilman niitä sovellus ei edes pyydä mikrofonia."
+    ]},
+    { h: "Asteikkoehdotukset tiedostosta", p: [
+      "Näkymässä ”Asteikot” (painike ”Tunnista”) sovellus voi ehdottaa asteikkoja myös ääni- tai videotiedoston perusteella. Valitset tiedoston itse Androidin tiedostovalitsimessa; näin sovellus saa käyttöönsä vain tämän yhden tiedoston eikä tarvitse muita käyttöoikeuksia. Ääniraita analysoidaan muistissa <strong>vain laitteella</strong>. <strong>Mitään ei kopioida, tallenneta eikä lähetetä.</strong>",
+      "Kun napautat ehdotettua asteikkoa, se otetaan käyttöön kuten mikä tahansa muu valinta (ja tallennetaan tarvittaessa asetusten mukana, katso alla). Tiedoston nimeä ja analyysia sovellus ei muista."
     ]},
     { h: "Mitä laitteelle tallennetaan", p: [
-      "Sovellus tallentaa näyttö- ja ulkoasuasetuksesi paikallisesti laitteellesi Androidin sisäänrakennetun <em>DataStore</em>-toiminnon avulla — esimerkiksi valitun näyttökielen, väriteeman, reikänumerorivin esitystavan, omat värisi ja merkkisi sävelasteille sekä sen, onko kertaluonteinen vihje jo nähty.",
+      "Sovellus tallentaa näyttö- ja ulkoasuasetuksesi paikallisesti laitteellesi Androidin sisäänrakennetun <em>DataStore</em>-toiminnon avulla — esimerkiksi valitun näyttökielen, väriteeman, reikänumerorivin esitystavan, omat värisi ja merkkisi sävelasteille, itse luomasi asteikot, viimeksi näytetyn näkymän (myös asteikon, jonka otat käyttöön kuuntelusta tai tiedostosta) sekä sen, onko kertaluonteinen vihje jo nähty.",
       "Nämä eivät ole henkilötietoja eivätkä ne poistu laitteeltasi. Jos Androidin varmuuskopiointi on käytössä, järjestelmä tallentaa ne Google-tilillesi muiden sovellustietojen ohella; se on käyttöjärjestelmän eikä tämän sovelluksen toiminto."
     ]},
     { h: "Kertaosto Google Playssa", p: [
@@ -1083,7 +1148,7 @@ T.fi = {
       "Maksutiedot käsittelee yksinomaan Google; tämän sovelluksen tarjoaja ei näe nimeäsi, osoitettasi eikä maksuvälinettäsi. Tähän käsittelyyn sovelletaan Googlen omaa tietosuojakäytäntöä: <a href=\"https://policies.google.com/privacy\">policies.google.com/privacy</a>."
     ]},
     { h: "Käyttöoikeudet lyhyesti", ul: [
-      "<strong>Mikrofoni</strong> — vain harjoitustilaa varten, katso yllä.",
+      "<strong>Mikrofoni</strong> — vain harjoitustilaa ja kuuntelua varten, katso yllä.",
       "<strong>Google Play Billing</strong> — jotta sovellus voi hoitaa kertaoston Play Kauppa -sovelluksen kautta.",
       "<strong>Internet ja verkon tila</strong> — tulevat Googlen ostokirjaston mukana ja ovat käytössä vain Google Play -ostojen käsittelyssä; sovellus itse ei lähetä niiden kautta mitään tietoja."
     ], p: [
@@ -1107,7 +1172,7 @@ T.fi = {
 T.da = {
   name: "Dansk", dir: "ltr",
   title: "Privatlivspolitik",
-  updated: "Sidst opdateret: 14. november 2026",
+  updated: "Sidst opdateret: 8. december 2026",
   langLabel: "Sprog",
   footer: "Harmonica Cheatsheet — Privatlivspolitik",
   binding: "Denne oversættelse er alene til hjælp for forståelsen. Kun den tyske version er bindende.",
@@ -1121,16 +1186,20 @@ T.da = {
     { h: "Kort fortalt", p: [
       "Harmonica Cheatsheet er et opslagsværk for mundharmonikaspillere. Alt beregnes og tegnes på din enhed, og appen selv <strong>sender ingen data</strong>. Der findes ingen server hos udbyderen, ingen brugerkonti, ingen reklamer og ingen analysesoftware. Der indsamles, gemmes eller overføres ingen personoplysninger."
     ]},
-    { h: "Mikrofonen i øvetilstand", p: [
-      "Appen har en øvetilstand: den lytter gennem mikrofonen og viser, hvilken tone du spiller, og hvor præcist du rammer den. Til det beder den én gang om tilladelsen <em>mikrofon</em>."
+    { h: "Mikrofonen: øvetilstand og lytning", p: [
+      "Appen bruger mikrofonen til to funktioner: I <strong>øvetilstanden</strong> lytter den og viser, hvilken tone du spiller, og hvor præcist du rammer den. Med <strong>Lyt med</strong> (skærmen »Skalaer«, knappen »Genkend«) lytter den til en sang, der spiller i nærheden, for eksempel fra en højttaler, og foreslår passende skalaer. Til det beder den én gang om tilladelsen <em>mikrofon</em>."
     ], ul: [
-      "Mikrofonen kører <strong>kun, så længe øvetilstanden er slået til</strong>. Slår du den fra eller forlader appen, frigives mikrofonen med det samme.",
+      "Mikrofonen kører <strong>kun, så længe øvetilstanden er slået til eller lytningen er i gang</strong>. Slår du øvetilstanden fra, eller afslutter eller lukker du lytningen, frigives mikrofonen med det samme. Lytningen stopper desuden af sig selv efter højst fem minutter.",
       "<strong>Der optages intet, og der gemmes intet.</strong> Signalet undersøges i hukommelsen i korte afsnit alene for tonehøjden og kasseres derefter.",
       "<strong>Der overføres intet.</strong> Analysen sker udelukkende på enheden; lydsignalet forlader den aldrig.",
-      "Øvetilstanden er slået fra, indtil du selv slår den til. Uden den beder appen slet ikke om mikrofonen."
+      "Begge funktioner er slået fra, indtil du selv starter dem. Uden dem beder appen slet ikke om mikrofonen."
+    ]},
+    { h: "Skalaforslag fra en fil", p: [
+      "På skærmen »Skalaer« (knappen »Genkend«) kan appen også foreslå skalaer ud fra en lyd- eller videofil. Du vælger selv filen i Androids filvælger; dermed får appen kun adgang til netop den ene fil og behøver ingen yderligere tilladelse. Lydsporet analyseres i hukommelsen <strong>kun på enheden</strong>. <strong>Intet kopieres, gemmes eller sendes.</strong>",
+      "Trykker du på en foreslået skala, vælges den som ethvert andet valg (og gemmes i givet fald sammen med indstillingerne, se nedenfor). Filnavnet og analysen gemmer appen ikke."
     ]},
     { h: "Hvad der ligger på enheden", p: [
-      "Appen gemmer dine visnings- og udseendeindstillinger lokalt på din enhed ved hjælp af Androids indbyggede <em>DataStore</em>-funktion — for eksempel det valgte visningssprog, farveskemaet, hvordan rækken med hulnumre vises, dine egne farver og tegn til skalatrinnene, og om et engangstip allerede er set.",
+      "Appen gemmer dine visnings- og udseendeindstillinger lokalt på din enhed ved hjælp af Androids indbyggede <em>DataStore</em>-funktion — for eksempel det valgte visningssprog, farveskemaet, hvordan rækken med hulnumre vises, dine egne farver og tegn til skalatrinnene, skalaer, du selv har oprettet, den senest viste visning (også en skala, du overtager fra lytningen eller fra en fil), og om et engangstip allerede er set.",
       "Det er ikke personoplysninger, og de forlader ikke din enhed. Har du slået Android-sikkerhedskopiering til, gemmer Android dem i din Google-konto sammen med andre appdata; det er en funktion i styresystemet, ikke i denne app."
     ]},
     { h: "Engangskøb i Google Play", p: [
@@ -1138,7 +1207,7 @@ T.da = {
       "Betalingsoplysninger behandles udelukkende af Google; udbyderen af denne app ser hverken navn, adresse eller betalingsmiddel. For den behandling gælder Googles egen privatlivspolitik: <a href=\"https://policies.google.com/privacy\">policies.google.com/privacy</a>."
     ]},
     { h: "Tilladelser i overblik", ul: [
-      "<strong>Mikrofon</strong> — kun til øvetilstanden, se ovenfor.",
+      "<strong>Mikrofon</strong> — kun til øvetilstanden og lytningen, se ovenfor.",
       "<strong>Google Play Billing</strong> — så appen kan håndtere engangskøbet via Play Butik-appen.",
       "<strong>Internet og netværksstatus</strong> — følger med Googles købsbibliotek og bruges kun til at håndtere køb med Google Play; appen selv sender ingen data via dem."
     ], p: [
@@ -1162,7 +1231,7 @@ T.da = {
 T.id = {
   name: "Bahasa Indonesia", dir: "ltr",
   title: "Kebijakan Privasi",
-  updated: "Terakhir diperbarui: 14 November 2026",
+  updated: "Terakhir diperbarui: 8 Desember 2026",
   langLabel: "Bahasa",
   footer: "Harmonica Cheatsheet — Kebijakan Privasi",
   binding: "Terjemahan ini disediakan untuk memudahkan pemahaman. Hanya versi bahasa Jerman yang mengikat.",
@@ -1176,16 +1245,20 @@ T.id = {
     { h: "Ringkasnya", p: [
       "Harmonica Cheatsheet adalah buku acuan bagi pemain harmonika. Semua perhitungan dan penggambaran dilakukan di perangkat Anda, dan aplikasi ini sendiri <strong>tidak mengirim data apa pun</strong>. Tidak ada server penyedia, tidak ada akun pengguna, tidak ada iklan, dan tidak ada perangkat lunak analitik. Tidak ada data pribadi yang dikumpulkan, disimpan, atau dikirimkan."
     ]},
-    { h: "Mikrofon dalam mode latihan", p: [
-      "Aplikasi ini memiliki mode latihan: ia mendengarkan melalui mikrofon dan menunjukkan nada apa yang sedang Anda mainkan serta seberapa tepat nada itu. Untuk itu ia meminta izin <em>mikrofon</em> satu kali saja."
+    { h: "Mikrofon: mode latihan dan mendengarkan", p: [
+      "Aplikasi ini memakai mikrofon untuk dua fitur: dalam <strong>mode latihan</strong> ia mendengarkan dan menunjukkan nada apa yang sedang Anda mainkan serta seberapa tepat nada itu. Dengan <strong>Dengarkan</strong> (layar „Tangga nada”, tombol „Kenali”), ia mendengarkan lagu yang sedang diputar di dekat Anda, misalnya dari speaker, dan menyarankan tangga nada yang cocok. Untuk itu ia meminta izin <em>mikrofon</em> satu kali saja."
     ], ul: [
-      "Mikrofon berjalan <strong>hanya selama mode latihan aktif</strong>. Begitu Anda mematikannya atau meninggalkan aplikasi, mikrofon segera dilepaskan.",
+      "Mikrofon berjalan <strong>hanya selama mode latihan aktif atau fitur Dengarkan sedang berjalan</strong>. Begitu Anda mematikan mode latihan, atau menghentikan atau menutup Dengarkan, mikrofon segera dilepaskan. Selain itu, Dengarkan berhenti dengan sendirinya setelah paling lama lima menit.",
       "<strong>Tidak ada yang direkam dan tidak ada yang disimpan.</strong> Sinyal diperiksa di memori dalam potongan pendek hanya untuk menentukan tinggi nadanya, lalu dibuang.",
       "<strong>Tidak ada yang dikirimkan.</strong> Analisis sepenuhnya berlangsung di perangkat; sinyal suara tidak pernah meninggalkannya.",
-      "Mode latihan tetap mati sampai Anda sendiri menyalakannya. Tanpa itu, aplikasi bahkan tidak meminta mikrofon."
+      "Kedua fitur tetap mati sampai Anda sendiri memulainya. Tanpa keduanya, aplikasi bahkan tidak meminta mikrofon."
+    ]},
+    { h: "Saran tangga nada dari file", p: [
+      "Di layar „Tangga nada” (tombol „Kenali”), aplikasi juga dapat menyarankan tangga nada dari file audio atau video. Anda sendiri yang memilih file di pemilih file Android; dengan begitu aplikasi hanya mendapat akses ke satu file itu saja dan tidak memerlukan izin tambahan. Trek audio dianalisis di memori <strong>hanya di perangkat</strong>. <strong>Tidak ada yang disalin, disimpan, atau dikirim.</strong>",
+      "Jika Anda mengetuk tangga nada yang disarankan, tangga nada itu dipilih seperti pilihan lainnya (dan bila perlu disimpan bersama pengaturan, lihat di bawah). Nama file dan hasil analisis tidak diingat oleh aplikasi."
     ]},
     { h: "Apa yang tersimpan di perangkat", p: [
-      "Aplikasi menyimpan pengaturan tampilan Anda secara lokal di perangkat menggunakan mekanisme <em>DataStore</em> bawaan Android — misalnya bahasa tampilan yang dipilih, skema warna, cara baris nomor lubang ditampilkan, warna dan tanda pilihan Anda sendiri untuk setiap tingkat nada, serta apakah suatu petunjuk sekali pakai sudah pernah dilihat.",
+      "Aplikasi menyimpan pengaturan tampilan Anda secara lokal di perangkat menggunakan mekanisme <em>DataStore</em> bawaan Android — misalnya bahasa tampilan yang dipilih, skema warna, cara baris nomor lubang ditampilkan, warna dan tanda pilihan Anda sendiri untuk setiap tingkat nada, tangga nada yang Anda buat sendiri, tampilan yang terakhir ditampilkan (termasuk tangga nada yang Anda ambil dari Dengarkan atau dari file), serta apakah suatu petunjuk sekali pakai sudah pernah dilihat.",
       "Semua itu bukan data pribadi dan tidak meninggalkan perangkat Anda. Jika Anda mengaktifkan cadangan Android, sistem menyimpannya ke akun Google Anda bersama data aplikasi lain; itu adalah fungsi sistem operasi, bukan fungsi aplikasi ini."
     ]},
     { h: "Pembelian sekali bayar di Google Play", p: [
@@ -1193,7 +1266,7 @@ T.id = {
       "Data pembayaran diproses semata-mata oleh Google; penyedia aplikasi ini tidak melihat nama, alamat, maupun alat pembayaran Anda. Untuk pemrosesan itu berlaku kebijakan privasi Google sendiri: <a href=\"https://policies.google.com/privacy\">policies.google.com/privacy</a>."
     ]},
     { h: "Izin secara sekilas", ul: [
-      "<strong>Mikrofon</strong> — hanya untuk mode latihan, lihat di atas.",
+      "<strong>Mikrofon</strong> — hanya untuk mode latihan dan fitur Dengarkan, lihat di atas.",
       "<strong>Google Play Billing</strong> — agar aplikasi dapat memproses pembelian sekali bayar melalui aplikasi Play Store.",
       "<strong>Internet dan status jaringan</strong> — dibawa oleh pustaka pembelian Google dan hanya dipakai untuk memproses pembelian dengan Google Play; aplikasi ini sendiri tidak mengirim data melaluinya."
     ], p: [
@@ -1217,7 +1290,7 @@ T.id = {
 T.th = {
   name: "ไทย", dir: "ltr",
   title: "นโยบายความเป็นส่วนตัว",
-  updated: "อัปเดตล่าสุด: 14 พฤศจิกายน 2026",
+  updated: "อัปเดตล่าสุด: 8 ธันวาคม 2026",
   langLabel: "ภาษา",
   footer: "Harmonica Cheatsheet — นโยบายความเป็นส่วนตัว",
   binding: "คำแปลนี้จัดทำขึ้นเพื่อความเข้าใจเท่านั้น ฉบับที่มีผลผูกพันคือฉบับภาษาเยอรมันเท่านั้น",
@@ -1231,16 +1304,20 @@ T.th = {
     { h: "โดยสรุป", p: [
       "Harmonica Cheatsheet เป็นคู่มืออ้างอิงสำหรับผู้เล่นฮาร์โมนิกา การคำนวณและการวาดทั้งหมดเกิดขึ้นบนอุปกรณ์ของคุณ และตัวแอปเอง<strong>ไม่ส่งข้อมูลใด ๆ</strong> ไม่มีเซิร์ฟเวอร์ของผู้ให้บริการ ไม่มีบัญชีผู้ใช้ ไม่มีโฆษณา และไม่มีซอฟต์แวร์วิเคราะห์ข้อมูล ไม่มีการเก็บรวบรวม จัดเก็บ หรือส่งต่อข้อมูลส่วนบุคคลใด ๆ"
     ]},
-    { h: "ไมโครโฟนในโหมดฝึกซ้อม", p: [
-      "แอปมีโหมดฝึกซ้อม โดยจะฟังผ่านไมโครโฟนและแสดงว่าคุณกำลังเล่นโน้ตใดและตรงเสียงเพียงใด สำหรับสิ่งนี้แอปจะขอสิทธิ์ <em>ไมโครโฟน</em> เพียงครั้งเดียว"
+    { h: "ไมโครโฟน: โหมดฝึกซ้อมและการฟังเพลง", p: [
+      "แอปใช้ไมโครโฟนสำหรับสองฟังก์ชัน ใน<strong>โหมดฝึกซ้อม</strong> แอปจะฟังและแสดงว่าคุณกำลังเล่นโน้ตใดและตรงเสียงเพียงใด ส่วนเมื่อใช้ <strong>ฟัง</strong> (หน้าจอ „สเกล” ปุ่ม „ตรวจจับ”) แอปจะฟังเพลงที่กำลังเปิดอยู่ใกล้ ๆ เช่น จากลำโพง และแนะนำสเกลที่เข้ากัน สำหรับสิ่งนี้แอปจะขอสิทธิ์ <em>ไมโครโฟน</em> เพียงครั้งเดียว"
     ], ul: [
-      "ไมโครโฟนจะทำงาน<strong>เฉพาะขณะที่เปิดโหมดฝึกซ้อมเท่านั้น</strong> เมื่อคุณปิดโหมดนี้หรือออกจากแอป ไมโครโฟนจะถูกปล่อยคืนทันที",
+      "ไมโครโฟนจะทำงาน<strong>เฉพาะขณะที่เปิดโหมดฝึกซ้อมหรือขณะที่กำลังฟังเพลงเท่านั้น</strong> เมื่อคุณปิดโหมดฝึกซ้อม หรือหยุดหรือปิดการฟัง ไมโครโฟนจะถูกปล่อยคืนทันที นอกจากนี้ การฟังจะหยุดเองภายในเวลาไม่เกินห้านาที",
       "<strong>ไม่มีการบันทึกและไม่มีการจัดเก็บใด ๆ</strong> สัญญาณจะถูกวิเคราะห์ในหน่วยความจำเป็นช่วงสั้น ๆ เพื่อหาระดับเสียงเท่านั้น แล้วจึงถูกทิ้งไป",
       "<strong>ไม่มีการส่งข้อมูลใด ๆ ออกไป</strong> การวิเคราะห์เกิดขึ้นบนอุปกรณ์ทั้งหมด สัญญาณเสียงไม่เคยออกจากอุปกรณ์",
-      "โหมดฝึกซ้อมจะปิดอยู่จนกว่าคุณจะเปิดเอง หากไม่เปิด แอปจะไม่ขอสิทธิ์ไมโครโฟนเลย"
+      "ทั้งสองฟังก์ชันจะปิดอยู่จนกว่าคุณจะเริ่มเอง หากไม่ใช้ฟังก์ชันเหล่านี้ แอปจะไม่ขอสิทธิ์ไมโครโฟนเลย"
+    ]},
+    { h: "แนะนำสเกลจากไฟล์", p: [
+      "ในหน้าจอ „สเกล” (ปุ่ม „ตรวจจับ”) แอปยังสามารถแนะนำสเกลจากไฟล์เสียงหรือไฟล์วิดีโอได้ด้วย คุณเลือกไฟล์เองในตัวเลือกไฟล์ของ Android ด้วยวิธีนี้แอปจะเข้าถึงได้เฉพาะไฟล์นั้นไฟล์เดียว และไม่ต้องใช้สิทธิ์อื่นใดเพิ่มเติม แทร็กเสียงจะถูกวิเคราะห์ในหน่วยความจำ<strong>บนอุปกรณ์เท่านั้น</strong> <strong>ไม่มีการคัดลอก จัดเก็บ หรือส่งสิ่งใดออกไป</strong>",
+      "หากคุณแตะสเกลที่แนะนำ สเกลนั้นจะถูกตั้งค่าเหมือนการเลือกอื่น ๆ (และอาจถูกบันทึกไว้พร้อมกับการตั้งค่า ดูด้านล่าง) แอปจะไม่จดจำชื่อไฟล์และผลการวิเคราะห์"
     ]},
     { h: "ข้อมูลใดที่อยู่บนอุปกรณ์", p: [
-      "แอปจัดเก็บการตั้งค่าการแสดงผลของคุณไว้บนอุปกรณ์เท่านั้น โดยใช้กลไก <em>DataStore</em> ที่มีมาในตัวของ Android เช่น ภาษาที่เลือกใช้ ชุดสี รูปแบบการแสดงแถวหมายเลขช่อง สีและเครื่องหมายที่คุณกำหนดเองสำหรับขั้นของบันไดเสียง และคำแนะนำแบบครั้งเดียวว่าเคยแสดงไปแล้วหรือยัง",
+      "แอปจัดเก็บการตั้งค่าการแสดงผลของคุณไว้บนอุปกรณ์เท่านั้น โดยใช้กลไก <em>DataStore</em> ที่มีมาในตัวของ Android เช่น ภาษาที่เลือกใช้ ชุดสี รูปแบบการแสดงแถวหมายเลขช่อง สีและเครื่องหมายที่คุณกำหนดเองสำหรับขั้นของบันไดเสียง สเกลที่คุณสร้างเอง มุมมองที่แสดงล่าสุด (รวมถึงสเกลที่คุณนำมาจากการฟังหรือจากไฟล์) และคำแนะนำแบบครั้งเดียวว่าเคยแสดงไปแล้วหรือยัง",
       "ข้อมูลเหล่านี้ไม่ใช่ข้อมูลส่วนบุคคลและจะไม่ออกจากอุปกรณ์ของคุณ หากคุณเปิดใช้การสำรองข้อมูลของ Android ระบบจะบันทึกข้อมูลเหล่านี้ไว้ในบัญชี Google ของคุณพร้อมกับข้อมูลแอปอื่น ๆ ซึ่งเป็นฟังก์ชันของระบบปฏิบัติการ ไม่ใช่ของแอปนี้"
     ]},
     { h: "การซื้อครั้งเดียวบน Google Play", p: [
@@ -1248,7 +1325,7 @@ T.th = {
       "ข้อมูลการชำระเงินได้รับการประมวลผลโดย Google เท่านั้น ผู้ให้บริการแอปนี้ไม่เห็นทั้งชื่อ ที่อยู่ หรือวิธีการชำระเงินของคุณ การประมวลผลดังกล่าวอยู่ภายใต้นโยบายความเป็นส่วนตัวของ Google เอง: <a href=\"https://policies.google.com/privacy\">policies.google.com/privacy</a>"
     ]},
     { h: "สิทธิ์โดยสรุป", ul: [
-      "<strong>ไมโครโฟน</strong> — สำหรับโหมดฝึกซ้อมเท่านั้น ดูด้านบน",
+      "<strong>ไมโครโฟน</strong> — สำหรับโหมดฝึกซ้อมและการฟังเพลงเท่านั้น ดูด้านบน",
       "<strong>Google Play Billing</strong> — เพื่อให้แอปดำเนินการซื้อครั้งเดียวผ่านแอป Play Store ได้",
       "<strong>อินเทอร์เน็ตและสถานะเครือข่าย</strong> — มาพร้อมกับไลบรารีการซื้อของ Google และใช้เพื่อดำเนินการซื้อกับ Google Play เท่านั้น ตัวแอปเองไม่ส่งข้อมูลใด ๆ ผ่านสิทธิ์เหล่านี้"
     ], p: [
@@ -1272,7 +1349,7 @@ T.th = {
 T.pt = {
   name: "Português", dir: "ltr",
   title: "Política de Privacidade",
-  updated: "Última atualização: 14 de novembro de 2026",
+  updated: "Última atualização: 8 de dezembro de 2026",
   langLabel: "Idioma",
   footer: "Harmonica Cheatsheet — Política de Privacidade",
   binding: "Esta tradução destina-se apenas a facilitar a compreensão. Só a versão alemã é vinculativa.",
@@ -1286,16 +1363,20 @@ T.pt = {
     { h: "Em resumo", p: [
       "Harmonica Cheatsheet é uma obra de consulta para tocadores de harmónica. Tudo é calculado e desenhado no seu dispositivo, e a própria aplicação <strong>não envia quaisquer dados</strong>. Não existe servidor do fornecedor, nem contas de utilizador, nem publicidade, nem software de análise. Não são recolhidos, guardados nem transmitidos quaisquer dados pessoais."
     ]},
-    { h: "O microfone no modo de treino", p: [
-      "A aplicação tem um modo de treino: escuta pelo microfone e mostra que nota está a tocar e com que exatidão a afina. Para isso pede uma única vez a permissão de <em>microfone</em>."
+    { h: "O microfone: modo de treino e escuta", p: [
+      "A aplicação usa o microfone para duas funções: no <strong>modo de treino</strong> escuta e mostra que nota está a tocar e com que exatidão a afina. Com <strong>Ouvir</strong> (ecrã «Escalas», botão «Detetar»), escuta uma música que esteja a tocar perto, por exemplo numa coluna, e sugere escalas adequadas. Para isso pede uma única vez a permissão de <em>microfone</em>."
     ], ul: [
-      "O microfone funciona <strong>apenas enquanto o modo de treino estiver ligado</strong>. Ao desligá-lo ou ao sair da aplicação, o microfone é libertado de imediato.",
+      "O microfone funciona <strong>apenas enquanto o modo de treino estiver ligado ou a escuta estiver em curso</strong>. Ao desligar o modo de treino, ou ao terminar ou fechar a escuta, o microfone é libertado de imediato. Além disso, a escuta termina por si só ao fim de, no máximo, cinco minutos.",
       "<strong>Nada é gravado e nada é guardado.</strong> O sinal é analisado em memória, em curtos fragmentos, apenas quanto à sua altura, e depois descartado.",
       "<strong>Nada é transmitido.</strong> A análise decorre inteiramente no dispositivo; o sinal de áudio nunca sai dele.",
-      "O modo de treino permanece desligado até que o ligue você mesmo. Sem ele, a aplicação nem sequer pede o microfone."
+      "Ambas as funções permanecem desligadas até que as inicie você mesmo. Sem elas, a aplicação nem sequer pede o microfone."
+    ]},
+    { h: "Sugerir escalas a partir de um ficheiro", p: [
+      "No ecrã «Escalas» (botão «Detetar»), a aplicação também pode sugerir escalas a partir de um ficheiro de áudio ou vídeo. É você quem escolhe o ficheiro no seletor de ficheiros do Android; assim, a aplicação só obtém acesso a esse único ficheiro e não precisa de mais nenhuma permissão. A faixa de áudio é analisada em memória <strong>apenas no dispositivo</strong>. <strong>Nada é copiado, guardado ou enviado.</strong>",
+      "Se tocar numa escala sugerida, esta é selecionada como qualquer outra escolha (e, se for caso disso, guardada com as definições, ver abaixo). A aplicação não guarda o nome do ficheiro nem a análise."
     ]},
     { h: "O que fica guardado no dispositivo", p: [
-      "A aplicação guarda as suas definições de apresentação localmente no dispositivo, através do mecanismo <em>DataStore</em> integrado no Android — por exemplo o idioma de apresentação escolhido, o esquema de cores, o modo como é mostrada a linha com os números dos furos, as suas próprias cores e marcas para os graus da escala, e se uma indicação única já foi vista.",
+      "A aplicação guarda as suas definições de apresentação localmente no dispositivo, através do mecanismo <em>DataStore</em> integrado no Android — por exemplo o idioma de apresentação escolhido, o esquema de cores, o modo como é mostrada a linha com os números dos furos, as suas próprias cores e marcas para os graus da escala, as escalas que criou você mesmo, a última vista mostrada (incluindo uma escala que adote da escuta ou de um ficheiro) e se uma indicação única já foi vista.",
       "Não são dados pessoais e não saem do seu dispositivo. Se tiver a cópia de segurança do Android ativada, o sistema guarda-os na sua conta Google juntamente com os dados de outras aplicações; trata-se de uma função do sistema operativo e não desta aplicação."
     ]},
     { h: "Compra única na Google Play", p: [
@@ -1303,7 +1384,7 @@ T.pt = {
       "Os dados de pagamento são tratados exclusivamente pela Google; o fornecedor desta aplicação não vê o seu nome, morada nem meio de pagamento. A esse tratamento aplica-se a política de privacidade da própria Google: <a href=\"https://policies.google.com/privacy\">policies.google.com/privacy</a>."
     ]},
     { h: "Permissões num relance", ul: [
-      "<strong>Microfone</strong> — apenas para o modo de treino, ver acima.",
+      "<strong>Microfone</strong> — apenas para o modo de treino e a escuta, ver acima.",
       "<strong>Google Play Billing</strong> — para que a aplicação possa tratar a compra única através da aplicação Play Store.",
       "<strong>Internet e estado da rede</strong> — vêm com a biblioteca de compras da Google e servem apenas para tratar compras com a Google Play; a própria aplicação não envia dados através delas."
     ], p: [
@@ -1327,7 +1408,7 @@ T.pt = {
 T.nl = {
   name: "Nederlands", dir: "ltr",
   title: "Privacyverklaring",
-  updated: "Laatst bijgewerkt: 14 november 2026",
+  updated: "Laatst bijgewerkt: 8 december 2026",
   langLabel: "Taal",
   footer: "Harmonica Cheatsheet — Privacyverklaring",
   binding: "Deze vertaling dient alleen ter verduidelijking. Uitsluitend de Duitse versie is bindend.",
@@ -1341,16 +1422,20 @@ T.nl = {
     { h: "Kort gezegd", p: [
       "Harmonica Cheatsheet is een naslagwerk voor mondharmonicaspelers. Alles wordt op je apparaat berekend en getekend, en de app zelf <strong>verstuurt geen gegevens</strong>. Er is geen server van de aanbieder, er zijn geen gebruikersaccounts, geen advertenties en geen analysesoftware. Er worden geen persoonsgegevens verzameld, opgeslagen of doorgegeven."
     ]},
-    { h: "De microfoon in de oefenmodus", p: [
-      "De app heeft een oefenmodus: hij luistert via de microfoon mee en laat zien welke toon je speelt en hoe zuiver die is. Daarvoor vraagt hij eenmalig de toestemming <em>microfoon</em>."
+    { h: "De microfoon: oefenmodus en meeluisteren", p: [
+      "De app gebruikt de microfoon voor twee functies: in de <strong>oefenmodus</strong> luistert hij mee en laat zien welke toon je speelt en hoe zuiver die is. Met <strong>Meeluisteren</strong> (scherm „Toonladders”, knop „Herkennen”) luistert hij naar een nummer dat in de buurt speelt, bijvoorbeeld uit een speaker, en stelt hij passende toonladders voor. Daarvoor vraagt hij eenmalig de toestemming <em>microfoon</em>."
     ], ul: [
-      "De microfoon loopt <strong>alleen zolang de oefenmodus aanstaat</strong>. Zet je hem uit of verlaat je de app, dan wordt de microfoon meteen weer vrijgegeven.",
+      "De microfoon loopt <strong>alleen zolang de oefenmodus aanstaat of het meeluisteren loopt</strong>. Zet je de oefenmodus uit, of stop of sluit je het meeluisteren, dan wordt de microfoon meteen weer vrijgegeven. Het meeluisteren stopt bovendien vanzelf na hoogstens vijf minuten.",
       "<strong>Er wordt niets opgenomen en niets bewaard.</strong> Het signaal wordt in het werkgeheugen in korte stukjes alleen op toonhoogte onderzocht en daarna weggegooid.",
       "<strong>Er wordt niets verzonden.</strong> De analyse gebeurt volledig op het apparaat; het geluidssignaal verlaat het nooit.",
-      "De oefenmodus staat uit totdat je hem zelf aanzet. Zonder die modus vraagt de app de microfoon niet eens aan."
+      "Beide functies staan uit totdat je ze zelf start. Zonder die functies vraagt de app de microfoon niet eens aan."
+    ]},
+    { h: "Toonladders voorstellen op basis van een bestand", p: [
+      "Op het scherm „Toonladders” (knop „Herkennen”) kan de app ook toonladders voorstellen op basis van een audio- of videobestand. Je kiest het bestand zelf in de bestandskiezer van Android; daardoor krijgt de app alleen toegang tot dat ene bestand en is er geen verdere toestemming nodig. Het geluidsspoor wordt in het werkgeheugen <strong>alleen op het apparaat</strong> geanalyseerd. <strong>Er wordt niets gekopieerd, bewaard of verzonden.</strong>",
+      "Tik je op een voorgestelde toonladder, dan wordt die ingesteld zoals elke andere keuze (en zo nodig met de instellingen bewaard, zie hieronder). Bestandsnaam en analyse onthoudt de app niet."
     ]},
     { h: "Wat er op het apparaat staat", p: [
-      "De app bewaart je weergave-instellingen lokaal op je apparaat via de ingebouwde Android-functie <em>DataStore</em> — bijvoorbeeld de gekozen weergavetaal, het kleurenschema, hoe de rij met gaatjesnummers wordt getoond, je eigen kleuren en tekens voor de toontrappen, en of een eenmalige tip al is gezien.",
+      "De app bewaart je weergave-instellingen lokaal op je apparaat via de ingebouwde Android-functie <em>DataStore</em> — bijvoorbeeld de gekozen weergavetaal, het kleurenschema, hoe de rij met gaatjesnummers wordt getoond, je eigen kleuren en tekens voor de toontrappen, toonladders die je zelf hebt aangemaakt, de laatst getoonde weergave (ook een toonladder die je uit het meeluisteren of een bestand overneemt) en of een eenmalige tip al is gezien.",
       "Dit zijn geen persoonsgegevens en ze verlaten je apparaat niet. Heb je de Android-back-up ingeschakeld, dan bewaart Android ze samen met andere app-gegevens in je Google-account; dat is een functie van het besturingssysteem, niet van deze app."
     ]},
     { h: "Eenmalige aankoop in Google Play", p: [
@@ -1358,7 +1443,7 @@ T.nl = {
       "Betaalgegevens worden uitsluitend door Google verwerkt; de aanbieder van deze app krijgt naam, adres noch betaalmiddel te zien. Daarvoor geldt de eigen privacyverklaring van Google: <a href=\"https://policies.google.com/privacy\">policies.google.com/privacy</a>."
     ]},
     { h: "Toestemmingen in één oogopslag", ul: [
-      "<strong>Microfoon</strong> — alleen voor de oefenmodus, zie hierboven.",
+      "<strong>Microfoon</strong> — alleen voor de oefenmodus en het meeluisteren, zie hierboven.",
       "<strong>Google Play Billing</strong> — zodat de app de eenmalige aankoop via de Play Store-app kan afhandelen.",
       "<strong>Internet en netwerkstatus</strong> — komen mee met de aankoopbibliotheek van Google en worden alleen gebruikt om aankopen via Google Play af te handelen; de app zelf verstuurt daarlangs geen gegevens."
     ], p: [
